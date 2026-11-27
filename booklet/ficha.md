@@ -74,3 +74,14 @@ profundidad o suministro disponible en cada localidad.
 Fuentes y cálculos: datos/FUENTES.md. La preparación de F5-A se reproduce con
 src/preparar_f5a.py después de la generación editorial. QR pendiente de URL
 pública estable en F5-B; no se codifica una dirección hipotética.
+
+## F5-B · publicación y acceso
+
+Booklet público: https://edgardomay.github.io/vm-equipo7-agua-bajo-los-pies/booklet/
+Visor LiDAR público: https://edgardomay.github.io/vm-equipo7-agua-bajo-los-pies/visor_lidar/
+PDF carta con QR: https://edgardomay.github.io/vm-equipo7-agua-bajo-los-pies/booklet/capitulo-08.pdf
+El QR principal dirige al LiDAR. Heidelberg queda como enlace secundario dentro
+del visor, no como escena principal o QR alternativo. Conservados créditos
+NASA G-LiHT / OpenTopography y CC BY 4.0. Decodificación automática validada;
+prueba física de escaneo pendiente de confirmación del usuario.
+No se modifican los CSV, hallazgos, clases, encuadres ni ETL.

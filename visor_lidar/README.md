@@ -84,3 +84,14 @@ sin remoto ni publicación. Ver docs/github_pages.md para el procedimiento poste
 QR principal pendiente de URL pública confirmada del visor en F5-B. No hay QR
 definitivo. Fuente de la imagen LiDAR: NASA G-LiHT / OpenTopography, CC BY 4.0;
 Heidelberg queda como referencia secundaria. No se amplió AR o malla 3D.
+
+## F5-B · destino público real
+
+Sitio: https://edgardomay.github.io/vm-equipo7-agua-bajo-los-pies/
+Capítulo: https://edgardomay.github.io/vm-equipo7-agua-bajo-los-pies/booklet/
+LiDAR principal: https://edgardomay.github.io/vm-equipo7-agua-bajo-los-pies/visor_lidar/
+Heidelberg secundario: https://edgardomay.github.io/vm-equipo7-agua-bajo-los-pies/visor_lidar/cenote.html
+PDF carta: https://edgardomay.github.io/vm-equipo7-agua-bajo-los-pies/booklet/capitulo-08.pdf
+QR definitivo generado, nominal 30 × 30 mm y margen de cuatro módulos.
+Decodificación automática del PDF aprobada; escaneo físico PENDIENTE_USUARIO.
+Los apartados anteriores documentan la preparación histórica, no el estado actual.

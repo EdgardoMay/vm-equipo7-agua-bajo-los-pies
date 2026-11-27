@@ -184,3 +184,9 @@ regional 31 de 413; los encuadres y posiciones generalizadas no cambian.
 Contexto del relieve: [CONAGUA, estudio técnico del 3105, sección 3.2](https://sidof.segob.gob.mx/notas/docFuente/5312870), planicie norte peninsular.
 Es contexto cualitativo, no un nuevo indicador de pendiente de Mérida ni prueba
 LiDAR de contaminación. No se adopta una afirmación de infiltración total de lluvia.
+
+## F5-B · distribución publicada
+
+URL del capítulo: https://edgardomay.github.io/vm-equipo7-agua-bajo-los-pies/booklet/. Los tres CSV y fuentes originales
+conservan sus SHA-256. QR y PDF no introducen observaciones ni indicadores.
+El PDF y QR servidos se cotejan por hash con los artefactos validados localmente.

@@ -12,7 +12,7 @@ import urllib.request
 import segno
 
 REPO=Path(__file__).resolve().parents[1]
-TAMANO_MM=28
+TAMANO_MM=30
 MARGEN_MODULOS=4
 
 

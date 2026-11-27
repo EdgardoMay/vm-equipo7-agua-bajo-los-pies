@@ -55,3 +55,14 @@ condición de luz/distancia. No declarar esos controles aprobados ahora.
 
 Referencias: [DENSO WAVE, margen de cuatro módulos](https://www.qrcode.com/en/howto/code.html/index.html)
 y [documentación de Segno](https://segno.readthedocs.io/en/latest/).
+
+## Estado F5-B vigente
+
+QR definitivo: booklet/img/qr-lidar.svg. URL real: https://edgardomay.github.io/vm-equipo7-agua-bajo-los-pies/visor_lidar/
+SVG y CSS nominales 30 mm; medición de impresión 29.997
+× 29.997 mm, ≥28 mm requeridos, cuatro módulos de
+margen blanco. PDF carta: booklet/capitulo-08.pdf, cuatro páginas con contenido.
+QR decodificado desde rasterización del PDF a 300 ppp con zxing-cpp: destino
+exacto coincidente con la URL pública. No se utilizó dirección hipotética o local.
+Pendiente: impresión y escaneo físico por el usuario con datos móviles.
+Los apartados F5-A anteriores son antecedentes del proceso, ya ejecutado en F5-B.

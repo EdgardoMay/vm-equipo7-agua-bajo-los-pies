@@ -60,3 +60,7 @@ Entorno virtual local creado, lectores F1 fijados y pyproj/shapely/playwright in
 ## F5-A · preparación Pages y Git local
 
 2026-11-27T04:19:10.675451+00:00: 37 pruebas aprobadas, ensayo bajo subruta y PDF carta de 4 páginas; tres CSV intactos, QR pendiente F5-B. Primer commit local autorizado tras pruebas; sin remoto ni push.
+
+## F5-B · publicación y QR definitivo
+
+2026-11-27T04:34:39.930112+00:00: repositorio nuevo, push normal y Pages main/(root). Sitio público inicial aprobado; QR real y PDF carta de cuatro páginas decodificados. 42 pruebas; CSV y LiDAR intactos. Ver informe y prueba pública final externa. Escaneo físico pendiente.

@@ -54,3 +54,17 @@ LD_LIBRARY_PATH=laboratorio_local/.venv_f2/runtime/usr/lib/x86_64-linux-gnu PLAY
 El script abre y cierra su servidor temporal; no inicializa Git ni publica.
 Para revisión manual, las instrucciones de servidor local están en reproduccion.md;
 no son una dependencia del producto público.
+
+## Configuración F5-B aplicada
+
+Cuenta/propietario: EdgardoMay. Repositorio nuevo público: https://github.com/EdgardoMay/vm-equipo7-agua-bajo-los-pies.
+Pages habilitado mediante API: build_type legacy, source main, path /, HTTPS.
+URL confirmada por GitHub: https://edgardomay.github.io/vm-equipo7-agua-bajo-los-pies/. Las cuatro entradas HTTP 200,
+D3 y recursos, nube y vista Heidelberg fueron verificadas en Chromium público.
+El destino del QR es el visor real. La prueba posterior al commit final verifica
+la versión QR y el PDF servido; su evidencia se registra fuera del árbol Git
+en laboratorio_local/logs/f5b/ para no crear commits autorreferentes.
+No se usó force push ni se modificó el repositorio original de fuentes.
+Sigue pendiente aceptación escrita de TI/Visualización de la URL sustituta para
+la recolección académica, si aplica; la autorización de publicación del usuario
+sí fue expresa. Escaneo físico del QR pendiente.

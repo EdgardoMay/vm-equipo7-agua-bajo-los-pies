@@ -1,0 +1,12 @@
+{
+  "repositorio": "https://github.com/EdgardoMay/vm-equipo7-agua-bajo-los-pies",
+  "sitio": "https://edgardomay.github.io/vm-equipo7-agua-bajo-los-pies/",
+  "booklet": "https://edgardomay.github.io/vm-equipo7-agua-bajo-los-pies/booklet/",
+  "lidar": "https://edgardomay.github.io/vm-equipo7-agua-bajo-los-pies/visor_lidar/",
+  "heidelberg_secundario": "https://edgardomay.github.io/vm-equipo7-agua-bajo-los-pies/visor_lidar/cenote.html",
+  "pdf": "https://edgardomay.github.io/vm-equipo7-agua-bajo-los-pies/booklet/capitulo-08.pdf",
+  "rama": "main",
+  "carpeta": "/",
+  "version": "F5-B-QR",
+  "prueba_fisica": "PENDIENTE_USUARIO"
+}

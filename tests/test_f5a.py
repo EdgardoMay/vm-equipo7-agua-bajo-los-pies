@@ -62,8 +62,12 @@ class F5A(unittest.TestCase):
         self.assertTrue(all(not any(r[:4]) and not any(r[-4:]) for r in matriz))
 
     def test_qr_publico_sigue_pendiente_y_pdf_sin_blancos(self):
-        self.assertFalse((REPO/'booklet/img/qr-lidar.svg').exists())
-        self.assertFalse((REPO/'booklet/assets/qr-config.js').exists())
+        if (REPO/'docs/manifest_f5b.csv').exists():
+            self.assertTrue((REPO/'booklet/img/qr-lidar.svg').is_file())
+            self.assertTrue((REPO/'booklet/assets/qr-config.js').is_file())
+        else:
+            self.assertFalse((REPO/'booklet/img/qr-lidar.svg').exists())
+            self.assertFalse((REPO/'booklet/assets/qr-config.js').exists())
         qa=json.loads((REPO/'docs/evidencias_f5a/navegador.json').read_text())
         self.assertEqual(qa['pdf']['paginas'],4);self.assertFalse(qa['pdf']['paginas_blancas'])
         self.assertGreaterEqual(qa['tamano_qr_css_mm'],20)

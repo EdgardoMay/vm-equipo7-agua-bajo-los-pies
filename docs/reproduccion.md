@@ -162,3 +162,14 @@ La suite completa tiene ahora 37 pruebas y requiere también requirements-qr.txt
 en el entorno virtual. Segno 1.6.6 solo prepara el futuro QR: no es dependencia web.
 No ejecutar generar_qr_lidar.py sin autorización F5-B y URL pública estable.
 La verificación read-only es src/cerrar_auditoria_f4.py --verificar.
+
+## Verificación de publicación F5-B
+
+Además de requirements-f2.txt y requirements-qr.txt, la suite de publicación usa
+requirements-publicacion.txt (zxing-cpp y pypdfium2), instalados solo en entorno
+virtual. No son dependencias web. src/validar_qr_pdf_f5b.py exporta y decodifica
+el PDF, src/comprobar_sitio_publico.py valida HTTPS inicial/final y
+src/cerrar_f5b.py prepara el manifiesto e inventario. La prueba pública final
+se guarda fuera del repositorio para registrar el SHA desplegado sin autorreferencia.
+Los PDF/PNG históricos excluidos siguen localmente. Prueba física solo se marca
+aprobada cuando el usuario confirma impresión y escaneo real.

@@ -1,0 +1,106 @@
+{
+  "resultado": "APROBADO",
+  "fecha_utc": "2026-11-27T04:29:12.421627+00:00",
+  "fase": "inicial",
+  "base_url": "https://edgardomay.github.io/vm-equipo7-agua-bajo-los-pies/",
+  "paginas": [
+    {
+      "url": "https://edgardomay.github.io/vm-equipo7-agua-bajo-los-pies/",
+      "http": 200
+    },
+    {
+      "url": "https://edgardomay.github.io/vm-equipo7-agua-bajo-los-pies/booklet/",
+      "http": 200
+    },
+    {
+      "url": "https://edgardomay.github.io/vm-equipo7-agua-bajo-los-pies/visor_lidar/",
+      "http": 200
+    },
+    {
+      "url": "https://edgardomay.github.io/vm-equipo7-agua-bajo-los-pies/visor_lidar/cenote.html",
+      "http": 200
+    }
+  ],
+  "escenas": [
+    {
+      "escena": 1,
+      "titulo": "Yucatán: 78.8 % de viviendas con fosa o tanque séptico",
+      "filas": 12
+    },
+    {
+      "escena": 2,
+      "titulo": "3 de 61 pozos del detalle tienen lectura en 2025",
+      "filas": 413
+    },
+    {
+      "escena": 3,
+      "titulo": "2,059.6 hm³/año de disponibilidad administrativa",
+      "filas": 65
+    }
+  ],
+  "recursos": [
+    {
+      "ruta": "booklet/datos/escena-1.csv",
+      "http": 200,
+      "sha256": "94c0320a5a778613000153bd9259287eb7e3d8425544b3a9db39661c60f01026",
+      "coincide_local": true
+    },
+    {
+      "ruta": "booklet/datos/escena-2.csv",
+      "http": 200,
+      "sha256": "38c9fe5126a6d600b8532253fb02a9fcbe317c68c3a7c90b399e4048676e993a",
+      "coincide_local": true
+    },
+    {
+      "ruta": "booklet/datos/escena-3.csv",
+      "http": 200,
+      "sha256": "cac4374ed6a1d7a0556dcf3b9ff04c5e687a77c237d0b8489d71c3c3661024cc",
+      "coincide_local": true
+    },
+    {
+      "ruta": "booklet/datos/contexto-pozos.geojson",
+      "http": 200,
+      "sha256": "f91c21662a5aedb2d1aa546c7972e77a6a49d9d1353b8cfe627c757f78df6fd8",
+      "coincide_local": true
+    },
+    {
+      "ruta": "booklet/assets/d3-7.9.0.min.js",
+      "http": 200,
+      "sha256": "f2094bbf6141b359722c4fe454eb6c4b0f0e42cc10cc7af921fc158fceb86539",
+      "coincide_local": true
+    },
+    {
+      "ruta": "visor_lidar/puntos.bin",
+      "http": 200,
+      "sha256": "cbb522debb1bcefb87dffd514fd337300bedd06adab817146f5dfbd519c0576b",
+      "coincide_local": true
+    },
+    {
+      "ruta": "visor_lidar/metadatos.json",
+      "http": 200,
+      "sha256": "5a137e9c5b688a87a9a246f5807c361994b3993e34a1bae6e74aefc34df1d18b",
+      "coincide_local": true
+    },
+    {
+      "ruta": "visor_lidar/recursos/hells-bells-vista.png",
+      "http": 200,
+      "sha256": "94c44725004aa2a25aad28390c46a718bf318ff0bfc5bf7425b8bdcbf21ac8cc",
+      "coincide_local": true
+    }
+  ],
+  "visor": {
+    "cargado": true,
+    "puntos": 39922,
+    "sha256": "cbb522debb1bcefb87dffd514fd337300bedd06adab817146f5dfbd519c0576b",
+    "frames": 1,
+    "errorWebGL": 0,
+    "exageracion": 1,
+    "clase": 0
+  },
+  "pixeles_puntos": 69519,
+  "navegador": "159.0.8154.6",
+  "errores_javascript": [],
+  "fallos_http": [],
+  "solicitudes_externas": [],
+  "prueba_fisica": "PENDIENTE_USUARIO"
+}

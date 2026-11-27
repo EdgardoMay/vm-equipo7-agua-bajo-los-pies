@@ -1,0 +1,35 @@
+{
+  "resultado": "APROBADO",
+  "fecha_utc": "2026-11-27T04:30:52.927772+00:00",
+  "url_codificada": "https://edgardomay.github.io/vm-equipo7-agua-bajo-los-pies/visor_lidar/",
+  "pdf": "booklet/capitulo-08.pdf",
+  "pdf_sha256": "2b3084bea9de5bc50e9d32828911f451cc8671be9e2f6462966e35e406a3ac7f",
+  "paginas": 4,
+  "formato": "carta 612×792 pt",
+  "caracteres_por_pagina": [
+    1270,
+    741,
+    1134,
+    1191
+  ],
+  "paginas_blancas": [],
+  "tamano_impreso": {
+    "ancho_mm": 29.997135416666666,
+    "alto_mm": 29.997135416666666
+  },
+  "svg_tamano_mm": 30,
+  "margen_modulos": 4,
+  "lecturas_qr_pdf": [
+    {
+      "pagina": 1,
+      "texto": "https://edgardomay.github.io/vm-equipo7-agua-bajo-los-pies/visor_lidar/",
+      "formato": "QR Code"
+    }
+  ],
+  "decodificador": "zxing-cpp",
+  "rasterizado_ppp": 300,
+  "errores_javascript": [],
+  "fallos_http": [],
+  "solicitudes_externas": [],
+  "prueba_fisica": "PENDIENTE_USUARIO"
+}

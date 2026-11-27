@@ -1,0 +1,12 @@
+{
+  "fecha_utc": "2026-11-27T04:29:45.276607+00:00",
+  "url": "https://edgardomay.github.io/vm-equipo7-agua-bajo-los-pies/visor_lidar/",
+  "qr_sha256": "a0b00c074883e6bd4ceb6da8bc8433613590b755deab62963a0f48219b67a534",
+  "nube_publica_sha256": "cbb522debb1bcefb87dffd514fd337300bedd06adab817146f5dfbd519c0576b",
+  "segno": "1.6.6",
+  "tamano_mm": 30,
+  "margen_modulos": 4,
+  "simbolo_mm": 24.666666666666668,
+  "version": 5,
+  "correccion": "M"
+}

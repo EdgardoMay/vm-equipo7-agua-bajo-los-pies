@@ -1,3 +1,5 @@
+> Estado vigente F5-B: sitio publicado en https://edgardomay.github.io/vm-equipo7-agua-bajo-los-pies/. [Booklet](https://edgardomay.github.io/vm-equipo7-agua-bajo-los-pies/booklet/), [LiDAR](https://edgardomay.github.io/vm-equipo7-agua-bajo-los-pies/visor_lidar/) y [PDF con QR](https://edgardomay.github.io/vm-equipo7-agua-bajo-los-pies/booklet/capitulo-08.pdf). Las secciones de preparación anteriores describen fases históricas; ver docs/informe_publicacion_f5b.md.
+
 # El agua bajo los pies · Equipo 7 · Visual Modeling UPY
 
 Gustavo y Edgardo · Acto 4 · Narrativa común: «¿Para quién está creciendo Mérida?».
@@ -112,3 +114,15 @@ es enlace secundario del visor. Falta coordinar el orden 3D del booklet integrad
 Validación vigente: src/validar_f5a.py, tests/ y src/cerrar_auditoria_f4.py --verificar.
 Para nuevas máquinas: instalar en entorno virtual src/requirements-f2.txt y
 src/requirements-qr.txt si se ejecutará la suite completa. No son dependencias web.
+
+## F5-B · publicación y QR
+
+Repositorio nuevo: https://github.com/EdgardoMay/vm-equipo7-agua-bajo-los-pies. Pages main y /(root), HTTPS real
+comprobado, sin API privada o laboratorio en ejecución. QR principal de 30 mm
+hacia el visor LiDAR; Heidelberg sigue secundario. PDF: booklet/capitulo-08.pdf.
+Fuentes, CSV y nube sin cambios. Revisión visual histórica conservada localmente,
+excluida del árbol actual mediante .gitignore; no se reescribe historia Git.
+Validación vigente: src/validar_qr_pdf_f5b.py y src/comprobar_sitio_publico.py.
+42 pruebas completas requieren también src/requirements-publicacion.txt en el
+entorno virtual; las dependencias de pruebas no se cargan en el sitio estático.
+La comprobación física del QR impreso permanece PENDIENTE hasta confirmación del usuario.

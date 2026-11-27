@@ -37,7 +37,7 @@ svg .numero.pequeno{font-size:18px}.eje text{font-family:Outfit,sans-serif;font-
 .etiqueta-final{paint-order:stroke;stroke:white;stroke-width:6px;stroke-linejoin:round}
 .puente{font-size:.9rem;line-height:1.45;border-top:2px solid #ed9f22;padding-top:.7rem}
 .qr-lidar[hidden]{display:none}.qr-lidar figure{margin:1rem 0;break-inside:avoid}
-.qr-lidar-imagen{display:block;width:28mm;height:28mm;min-width:28mm;max-width:28mm;background:white}
+.qr-lidar-imagen{display:block;width:30mm;height:30mm;min-width:30mm;max-width:30mm;background:white}
 .qr-lidar figcaption{font-size:9pt;overflow-wrap:anywhere;line-height:1.4;margin-top:2mm}
 @media print{
  /* Saltos entre páginas de contenido, sin forzar uno después de la última escena. */

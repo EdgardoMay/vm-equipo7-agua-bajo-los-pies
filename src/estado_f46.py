@@ -11,6 +11,19 @@ def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 
 
 def verificar_fases():
+    f5b=REPO/'docs/manifest_f5b.csv'
+    if f5b.exists():
+        import json
+        permitidos={'booklet/index.html','booklet/assets/booklet.css','booklet/README.md','booklet/ficha.md','booklet/datos/FUENTES.md','visor_lidar/README.md'}
+        base=json.loads((REPO/'docs/evidencias_f5b/estado_anterior.json').read_text())['archivos']
+        for r in base:
+            if r['ruta'].startswith(('booklet/','visor_lidar/')) and r['ruta'] not in permitidos:
+                assert sha(REPO/r['ruta'])==r['sha256'],r['ruta']
+        with f5b.open() as f:filas=list(csv.DictReader(f))
+        nombres={str(p.relative_to(REPO)) for c in ('booklet','visor_lidar') for p in (REPO/c).rglob('*') if p.is_file()}
+        assert nombres=={r['ruta'] for r in filas}
+        for r in filas:assert sha(REPO/r['ruta'])==r['sha256'],r['ruta']
+        return
     f5a=REPO/'docs/manifest_f5a.csv'
     if f5a.exists():
         import json
