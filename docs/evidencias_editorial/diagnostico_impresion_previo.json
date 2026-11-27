@@ -1,0 +1,24 @@
+[
+  {
+    "formato": "Letter",
+    "paginas": 4,
+    "caracteres_por_pagina": [
+      1048,
+      748,
+      876,
+      977
+    ],
+    "paginas_blancas": []
+  },
+  {
+    "formato": "A4",
+    "paginas": 4,
+    "caracteres_por_pagina": [
+      1048,
+      748,
+      876,
+      977
+    ],
+    "paginas_blancas": []
+  }
+]

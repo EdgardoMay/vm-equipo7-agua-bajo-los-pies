@@ -1,0 +1,22 @@
+{
+  "tipo": "Extracto de metadatos públicos de licencia; no copia binaria del original",
+  "url_original": "https://www.datos.gob.mx/api/3/action/package_show?id=aguas_subterraneas",
+  "sha256_original": "3203775196adc595fede814804b5aff036c35dc5390b190439f06e88286b3b4c",
+  "productor": "CONAGUA",
+  "license_id": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "consulta": "2026-11-26, F3",
+  "recursos": [
+    {
+      "id": "0f0e424e-f87d-4425-87f3-0001b2a45d88",
+      "name": "Disponibilidad de agua subterránea",
+      "url": "https://repodatos.atdt.gob.mx/api_update/conagua/aguas_subterraneas/disponibilidad_agua_subterranea.zip"
+    },
+    {
+      "id": "be6cdb75-a605-4e2f-a85d-e624fede74e7",
+      "name": "Red piezométrica",
+      "url": "https://repodatos.atdt.gob.mx/api_update/conagua/aguas_subterraneas/red_piezometrica.zip"
+    }
+  ],
+  "campos_excluidos": "Identificadores de usuarios del portal y metadatos administrativos ajenos a licencia"
+}

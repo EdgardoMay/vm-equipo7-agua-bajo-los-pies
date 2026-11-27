@@ -1,0 +1,55 @@
+{
+  "git_publicable": false,
+  "git_anidados": [],
+  "git_principal": {
+    "existe": true,
+    "modo": "0o555",
+    "contenido_no_modificado": true
+  },
+  "variables_git_presentes": [],
+  "comandos": [
+    {
+      "comando": "git -C repo_publicable rev-parse --show-toplevel",
+      "codigo": 128,
+      "salida": "fatal: not a git repository (or any of the parent directories): .git"
+    },
+    {
+      "comando": "git -C repo_publicable status --short",
+      "codigo": 128,
+      "salida": "fatal: not a git repository (or any of the parent directories): .git"
+    },
+    {
+      "comando": "git -C repo_publicable remote -v",
+      "codigo": 128,
+      "salida": "fatal: not a git repository (or any of the parent directories): .git"
+    },
+    {
+      "comando": "git -C repo_publicable branch --show-current",
+      "codigo": 128,
+      "salida": "fatal: not a git repository (or any of the parent directories): .git"
+    },
+    {
+      "comando": "git --version",
+      "codigo": 0,
+      "salida": "git version 2.43.0"
+    }
+  ],
+  "alcance": "Inspección local; no git init, cambios de configuración, commit ni conexión remota",
+  "config_global": {
+    "codigo": 0,
+    "claves": [
+      "user.name",
+      "user.email",
+      "credential.https://github.com.helper",
+      "credential.https://github.com.helper",
+      "credential.https://gist.github.com.helper",
+      "credential.https://gist.github.com.helper"
+    ],
+    "valores_no_publicados": true
+  },
+  "config_system": {
+    "codigo": 128,
+    "claves": [],
+    "valores_no_publicados": true
+  }
+}

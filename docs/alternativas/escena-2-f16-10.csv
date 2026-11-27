@@ -1,0 +1,18 @@
+serie,periodo_referencia,ambito,tipo_resultado,clase_original,descripcion,poligonos_originales,area_km2,area_ambito_km2,porcentaje_ambito,unidad,fuente_id,fecha_corte
+V,2010-2011,Carta F16-10 Mérida; no ciudad ni municipio,alternativa_transversal_sin_crecimiento,ADV,DESPROVISTO DE VEGETACION,15,21.008798092,23096.753025525,0.090959963,km2_y_porcentaje,R161,2010-2011
+V,2010-2011,Carta F16-10 Mérida; no ciudad ni municipio,alternativa_transversal_sin_crecimiento,AH,ASENTAMIENTOS HUMANOS,87,139.924057026,23096.753025525,0.605817003,km2_y_porcentaje,R161,2010-2011
+V,2010-2011,Carta F16-10 Mérida; no ciudad ni municipio,alternativa_transversal_sin_crecimiento,DV,SIN VEGETACIÓN APARENTE,7,11.107578222,23096.753025525,0.048091514,km2_y_porcentaje,R161,2010-2011
+V,2010-2011,Carta F16-10 Mérida; no ciudad ni municipio,alternativa_transversal_sin_crecimiento,H2O,CUERPO  DE AGUA,153,3.372250198,23096.753025525,0.014600538,km2_y_porcentaje,R161,2010-2011
+V,2010-2011,Carta F16-10 Mérida; no ciudad ni municipio,alternativa_transversal_sin_crecimiento,IAPF,AGRÍCOLA-PECUARIA-FORESTAL,456,3281.970262002,23096.753025525,14.209660805,km2_y_porcentaje,R161,2010-2011
+V,2010-2011,Carta F16-10 Mérida; no ciudad ni municipio,alternativa_transversal_sin_crecimiento,PI,PASTIZAL INDUCIDO,1,3.788555841,23096.753025525,0.016402980,km2_y_porcentaje,R161,2010-2011
+V,2010-2011,Carta F16-10 Mérida; no ciudad ni municipio,alternativa_transversal_sin_crecimiento,SMQ,SELVA MEDIANA SUBPERENNIFOLIA,1,23.582056832,23096.753025525,0.102101178,km2_y_porcentaje,R161,2010-2011
+V,2010-2011,Carta F16-10 Mérida; no ciudad ni municipio,alternativa_transversal_sin_crecimiento,VSA/SBC,SELVA BAJA CADUCIFOLIA,3,358.655519497,23096.753025525,1.552839566,km2_y_porcentaje,R161,2010-2011
+V,2010-2011,Carta F16-10 Mérida; no ciudad ni municipio,alternativa_transversal_sin_crecimiento,VSA/SMC,SELVA MEDIANA CADUCIFOLIA,4,4794.589189242,23096.753025525,20.758715236,km2_y_porcentaje,R161,2010-2011
+V,2010-2011,Carta F16-10 Mérida; no ciudad ni municipio,alternativa_transversal_sin_crecimiento,VSA/SMQ,SELVA MEDIANA SUBPERENNIFOLIA,1,1095.634523724,23096.753025525,4.743673375,km2_y_porcentaje,R161,2010-2011
+V,2010-2011,Carta F16-10 Mérida; no ciudad ni municipio,alternativa_transversal_sin_crecimiento,VSA/SMS,SELVA MEDIANA SUBCADUCIFOLIA,14,11396.993825656,23096.753025525,49.344571564,km2_y_porcentaje,R161,2010-2011
+V,2010-2011,Carta F16-10 Mérida; no ciudad ni municipio,alternativa_transversal_sin_crecimiento,VSa/SBC,SELVA BAJA CADUCIFOLIA,7,154.277921507,23096.753025525,0.667963680,km2_y_porcentaje,R161,2010-2011
+V,2010-2011,Carta F16-10 Mérida; no ciudad ni municipio,alternativa_transversal_sin_crecimiento,VSa/SMC,SELVA MEDIANA CADUCIFOLIA,27,378.886612422,23096.753025525,1.640432367,km2_y_porcentaje,R161,2010-2011
+V,2010-2011,Carta F16-10 Mérida; no ciudad ni municipio,alternativa_transversal_sin_crecimiento,VSa/SMQ,SELVA MEDIANA SUBPERENNIFOLIA,7,95.521010090,23096.753025525,0.413568998,km2_y_porcentaje,R161,2010-2011
+V,2010-2011,Carta F16-10 Mérida; no ciudad ni municipio,alternativa_transversal_sin_crecimiento,VSa/SMS,SELVA MEDIANA SUBCADUCIFOLIA,38,1078.569996467,23096.753025525,4.669790577,km2_y_porcentaje,R161,2010-2011
+V,2010-2011,Carta F16-10 Mérida; no ciudad ni municipio,alternativa_transversal_sin_crecimiento,VSh/SMC,SELVA MEDIANA CADUCIFOLIA,1,1.794838941,23096.753025525,0.007770958,km2_y_porcentaje,R161,2010-2011
+V,2010-2011,Carta F16-10 Mérida; no ciudad ni municipio,alternativa_transversal_sin_crecimiento,ZU,ZONA URBANA,116,257.076029764,23096.753025525,1.113039696,km2_y_porcentaje,R161,2010-2011

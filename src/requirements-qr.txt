@@ -1,0 +1,2 @@
+# Solo generación futura del QR; el sitio estático no necesita Python ni paquetes.
+segno==1.6.6

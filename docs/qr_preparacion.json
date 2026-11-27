@@ -1,0 +1,14 @@
+{
+  "estado": "PENDIENTE_URL_PUBLICA_F5B",
+  "qr_definitivo_generado": false,
+  "url_publica": null,
+  "formato": "SVG",
+  "tamano_mm": 28,
+  "margen_modulos": 4,
+  "correccion": "M",
+  "url_impresa_debajo": true,
+  "generador": "src/generar_qr_lidar.py",
+  "segno": "1.6.6",
+  "prueba": "Texto técnico en memoria, sin codificar URL hipotética ni guardar QR",
+  "validacion_fisica": "PENDIENTE"
+}

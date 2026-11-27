@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 315" role="img" aria-labelledby="t d">
+<title id="t">Envolvente real de la tesela LiDAR</title><desc id="d">Rectángulo calculado a partir de los extremos UTM del archivo original; no delimita una cueva ni un predio.</desc>
+<rect width="500" height="315" rx="16" fill="#fff"/><rect x="70" y="32" width="216.17" height="210.00" fill="#ed9f2233" stroke="#600d8b" stroke-width="2"/>
+<text x="80" y="61" font-family="sans-serif" font-size="16">Bounding box del archivo</text>
+<text x="70" y="260.00" font-family="sans-serif" font-size="17">412.85 m este–oeste × 401.06 m norte–sur</text>
+<text x="70" y="284.00" font-family="sans-serif" font-size="12">EPSG:32616 · norte de cuadrícula hacia arriba</text>
+<path d="M445 85 V40 l-6 12 m6-12 6 12" stroke="#600d8b" stroke-width="2" fill="none"/>
+<text x="438" y="29" font-family="sans-serif" font-size="16">N</text></svg>

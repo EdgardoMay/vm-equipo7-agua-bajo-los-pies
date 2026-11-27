@@ -1,0 +1,6 @@
+ruta,sha256,bytes,filas
+repo_publicable/booklet/datos/escena-1.csv,94c0320a5a778613000153bd9259287eb7e3d8425544b3a9db39661c60f01026,1211,12
+repo_publicable/booklet/datos/escena-2.csv,3285c2ceefa2194e915cff4347ceee87b0679c3f45bbd13b7810080159566828,3638,17
+repo_publicable/booklet/datos/escena-3.csv,1a84dcf9256e1b79c7139e9ef9272edeef2a6e16c496936f009b07e9bd54d245,14371,78
+repo_publicable/visor_lidar/puntos.bin,cbb522debb1bcefb87dffd514fd337300bedd06adab817146f5dfbd519c0576b,638752,39922
+repo_publicable/visor_lidar/metadatos.json,5a137e9c5b688a87a9a246f5807c361994b3993e34a1bae6e74aefc34df1d18b,1136,

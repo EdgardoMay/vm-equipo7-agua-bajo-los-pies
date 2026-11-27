@@ -1,0 +1,7 @@
+# Mantener identidad SHA-256 de archivos auditados; sin conversión de finales de línea.
+* -text
+# CSV históricos usan CRLF: el CR forma parte del terminador, no es espacio accidental.
+*.csv whitespace=cr-at-eol
+# Textos legales de terceros: conservar espacios y bytes del original.
+booklet/assets/Outfit-OFL.txt whitespace=-blank-at-eol
+visor_lidar/recursos/Outfit-OFL.txt whitespace=-blank-at-eol

@@ -1,0 +1,45 @@
+{
+  "resultado": "APROBADO",
+  "metodo": "ETL completa en copia desechable; raw compartido solo para lectura y verificado antes/después",
+  "archivos_raw_verificados": 50,
+  "comandos": [
+    "ejecutar_f2.py",
+    "preparar_f3.py",
+    "unittest test_f2.py",
+    "unittest test_f3.py"
+  ],
+  "pruebas_datos": 13,
+  "salidas": [
+    {
+      "ruta": "booklet/datos/escena-1.csv",
+      "sha256": "94c0320a5a778613000153bd9259287eb7e3d8425544b3a9db39661c60f01026",
+      "coincide": true
+    },
+    {
+      "ruta": "booklet/datos/escena-2.csv",
+      "sha256": "3285c2ceefa2194e915cff4347ceee87b0679c3f45bbd13b7810080159566828",
+      "coincide": true
+    },
+    {
+      "ruta": "booklet/datos/escena-3.csv",
+      "sha256": "cac4374ed6a1d7a0556dcf3b9ff04c5e687a77c237d0b8489d71c3c3661024cc",
+      "coincide": true
+    },
+    {
+      "ruta": "booklet/ficha.md",
+      "sha256": "e6421846b4ac6247b0d1645372ce275e6ea0e3b65ee250d193742817988a91b0",
+      "coincide": true
+    },
+    {
+      "ruta": "visor_lidar/puntos.bin",
+      "sha256": "cbb522debb1bcefb87dffd514fd337300bedd06adab817146f5dfbd519c0576b",
+      "coincide": true
+    },
+    {
+      "ruta": "visor_lidar/metadatos.json",
+      "sha256": "5a137e9c5b688a87a9a246f5807c361994b3993e34a1bae6e74aefc34df1d18b",
+      "coincide": true
+    }
+  ],
+  "entrega_original": "Sin modificaciones; copia temporal eliminada por el script"
+}

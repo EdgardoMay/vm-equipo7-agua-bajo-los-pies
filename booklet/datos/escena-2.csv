@@ -1,0 +1,414 @@
+registro,codigo_acuifero,entidad,anio,longitud_aproximada,latitud_aproximada,lectura_disponible,unidad,resolucion_grados,fuente_id,fecha_corte
+p0001,3105,Campeche,2025,-90.04,20.40,no,registro_de_red,0.01,R082,2025
+p0002,3105,Campeche,2025,-90.03,20.44,no,registro_de_red,0.01,R082,2025
+p0003,3105,Campeche,2025,-90.03,20.44,no,registro_de_red,0.01,R082,2025
+p0004,3105,Campeche,2025,-90.06,20.38,no,registro_de_red,0.01,R082,2025
+p0005,3105,Campeche,2025,-90.06,20.37,no,registro_de_red,0.01,R082,2025
+p0006,3105,Campeche,2025,-90.15,20.39,no,registro_de_red,0.01,R082,2025
+p0007,3105,Campeche,2025,-90.24,20.40,no,registro_de_red,0.01,R082,2025
+p0008,3105,Campeche,2025,-90.24,20.40,no,registro_de_red,0.01,R082,2025
+p0009,3105,Campeche,2025,-90.24,20.51,no,registro_de_red,0.01,R082,2025
+p0010,3105,Campeche,2025,-90.24,20.51,no,registro_de_red,0.01,R082,2025
+p0011,3105,Campeche,2025,-90.24,20.51,no,registro_de_red,0.01,R082,2025
+p0012,3105,Campeche,2025,-90.24,20.44,no,registro_de_red,0.01,R082,2025
+p0013,3105,Campeche,2025,-90.25,20.37,no,registro_de_red,0.01,R082,2025
+p0014,3105,Campeche,2025,-90.25,20.37,no,registro_de_red,0.01,R082,2025
+p0015,3105,Campeche,2025,-90.24,20.37,no,registro_de_red,0.01,R082,2025
+p0016,3105,Campeche,2025,-90.22,20.36,no,registro_de_red,0.01,R082,2025
+p0017,3105,Campeche,2025,-90.18,20.32,no,registro_de_red,0.01,R082,2025
+p0018,3105,Campeche,2025,-90.18,20.32,no,registro_de_red,0.01,R082,2025
+p0019,3105,Campeche,2025,-90.14,20.31,no,registro_de_red,0.01,R082,2025
+p0020,3105,Campeche,2025,-90.14,20.31,no,registro_de_red,0.01,R082,2025
+p0021,3105,Campeche,2025,-90.14,20.31,no,registro_de_red,0.01,R082,2025
+p0022,3105,Campeche,2025,-90.10,20.33,no,registro_de_red,0.01,R082,2025
+p0023,3105,Campeche,2025,-90.13,20.18,no,registro_de_red,0.01,R082,2025
+p0024,3105,Campeche,2025,-90.06,20.29,no,registro_de_red,0.01,R082,2025
+p0025,3105,Campeche,2025,-90.06,20.29,no,registro_de_red,0.01,R082,2025
+p0026,3105,Campeche,2025,-90.06,20.29,no,registro_de_red,0.01,R082,2025
+p0027,3105,Campeche,2025,-90.06,20.31,no,registro_de_red,0.01,R082,2025
+p0028,3105,Campeche,2025,-90.06,20.32,no,registro_de_red,0.01,R082,2025
+p0029,3105,Campeche,2025,-90.18,20.27,no,registro_de_red,0.01,R082,2025
+p0030,3105,Campeche,2025,-90.18,20.27,no,registro_de_red,0.01,R082,2025
+p0031,3105,Campeche,2025,-90.24,20.25,no,registro_de_red,0.01,R082,2025
+p0032,3105,Campeche,2025,-90.17,20.23,no,registro_de_red,0.01,R082,2025
+p0033,3105,Campeche,2025,-90.12,20.20,no,registro_de_red,0.01,R082,2025
+p0034,3105,Campeche,2025,-90.10,20.23,no,registro_de_red,0.01,R082,2025
+p0035,3105,Campeche,2025,-90.10,20.24,no,registro_de_red,0.01,R082,2025
+p0036,3105,Campeche,2025,-90.10,20.24,no,registro_de_red,0.01,R082,2025
+p0037,3105,Campeche,2025,-90.17,20.15,no,registro_de_red,0.01,R082,2025
+p0038,3105,Campeche,2025,-90.18,20.14,no,registro_de_red,0.01,R082,2025
+p0039,3105,Campeche,2025,-90.19,20.14,no,registro_de_red,0.01,R082,2025
+p0040,3105,Campeche,2025,-90.22,20.04,no,registro_de_red,0.01,R082,2025
+p0041,3105,Campeche,2025,-90.22,20.05,no,registro_de_red,0.01,R082,2025
+p0042,3105,Campeche,2025,-90.24,20.03,no,registro_de_red,0.01,R082,2025
+p0043,3105,Campeche,2025,-90.15,19.82,no,registro_de_red,0.01,R082,2025
+p0044,3105,Campeche,2025,-90.22,19.97,no,registro_de_red,0.01,R082,2025
+p0045,3105,Campeche,2025,-89.74,20.01,no,registro_de_red,0.01,R082,2025
+p0046,3105,Campeche,2025,-89.97,20.19,no,registro_de_red,0.01,R082,2025
+p0047,3105,Campeche,2025,-90.42,19.91,no,registro_de_red,0.01,R082,2025
+p0048,3105,Campeche,2025,-90.41,19.92,no,registro_de_red,0.01,R082,2025
+p0049,3105,Campeche,2025,-89.86,19.67,no,registro_de_red,0.01,R082,2025
+p0050,3105,Campeche,2025,-89.86,19.66,no,registro_de_red,0.01,R082,2025
+p0051,3105,Campeche,2025,-89.85,19.59,no,registro_de_red,0.01,R082,2025
+p0052,3105,Campeche,2025,-89.73,19.46,no,registro_de_red,0.01,R082,2025
+p0053,3105,Campeche,2025,-89.73,19.46,no,registro_de_red,0.01,R082,2025
+p0054,3105,Campeche,2025,-90.27,19.84,no,registro_de_red,0.01,R082,2025
+p0055,3105,Campeche,2025,-90.39,19.93,no,registro_de_red,0.01,R082,2025
+p0056,3105,Campeche,2025,-90.38,19.91,no,registro_de_red,0.01,R082,2025
+p0057,3105,Campeche,2025,-90.36,19.92,no,registro_de_red,0.01,R082,2025
+p0058,3105,Campeche,2025,-90.17,20.14,no,registro_de_red,0.01,R082,2025
+p0059,3105,Campeche,2025,-90.40,19.80,no,registro_de_red,0.01,R082,2025
+p0060,3105,Campeche,2025,-90.23,20.17,no,registro_de_red,0.01,R082,2025
+p0061,3105,Campeche,2025,-90.23,20.17,no,registro_de_red,0.01,R082,2025
+p0062,3105,Campeche,2025,-90.11,20.18,no,registro_de_red,0.01,R082,2025
+p0063,3105,Campeche,2025,-90.11,20.19,no,registro_de_red,0.01,R082,2025
+p0064,3105,Campeche,2025,-89.97,20.21,no,registro_de_red,0.01,R082,2025
+p0065,3105,Campeche,2025,-89.97,20.21,no,registro_de_red,0.01,R082,2025
+p0066,3105,Campeche,2025,-89.73,20.12,no,registro_de_red,0.01,R082,2025
+p0067,3105,Campeche,2025,-89.87,19.65,no,registro_de_red,0.01,R082,2025
+p0068,3105,Campeche,2025,-89.87,19.65,no,registro_de_red,0.01,R082,2025
+p0069,3105,Campeche,2025,-89.79,19.53,no,registro_de_red,0.01,R082,2025
+p0070,3105,Campeche,2025,-90.35,19.96,no,registro_de_red,0.01,R082,2025
+p0071,3105,Campeche,2025,-90.35,19.95,no,registro_de_red,0.01,R082,2025
+p0072,3105,Campeche,2025,-90.17,20.24,no,registro_de_red,0.01,R082,2025
+p0073,3105,Campeche,2025,-90.13,20.18,no,registro_de_red,0.01,R082,2025
+p0074,3105,Campeche,2025,-90.22,20.04,no,registro_de_red,0.01,R082,2025
+p0075,3105,Campeche,2025,-90.12,19.99,no,registro_de_red,0.01,R082,2025
+p0076,3105,Campeche,2025,-89.86,19.67,no,registro_de_red,0.01,R082,2025
+p0077,3105,Campeche,2025,-89.73,19.46,no,registro_de_red,0.01,R082,2025
+p0078,3105,Campeche,2025,-90.73,19.22,no,registro_de_red,0.01,R082,2025
+p0079,3105,Campeche,2025,-90.73,19.13,no,registro_de_red,0.01,R082,2025
+p0080,3105,Campeche,2025,-90.72,19.09,no,registro_de_red,0.01,R082,2025
+p0081,3105,Campeche,2025,-90.81,19.06,no,registro_de_red,0.01,R082,2025
+p0082,3105,Campeche,2025,-90.71,19.04,no,registro_de_red,0.01,R082,2025
+p0083,3105,Campeche,2025,-90.73,18.97,no,registro_de_red,0.01,R082,2025
+p0084,3105,Campeche,2025,-90.73,18.97,no,registro_de_red,0.01,R082,2025
+p0085,3105,Campeche,2025,-90.71,18.97,no,registro_de_red,0.01,R082,2025
+p0086,3105,Campeche,2025,-90.85,18.62,no,registro_de_red,0.01,R082,2025
+p0087,3105,Campeche,2025,-90.92,18.62,no,registro_de_red,0.01,R082,2025
+p0088,3105,Campeche,2025,-91.00,18.63,no,registro_de_red,0.01,R082,2025
+p0089,3105,Campeche,2025,-91.00,18.63,no,registro_de_red,0.01,R082,2025
+p0090,3105,Campeche,2025,-91.05,18.63,no,registro_de_red,0.01,R082,2025
+p0091,3105,Campeche,2025,-91.03,18.60,no,registro_de_red,0.01,R082,2025
+p0092,3105,Campeche,2025,-91.09,18.52,no,registro_de_red,0.01,R082,2025
+p0093,3105,Campeche,2025,-91.09,18.53,no,registro_de_red,0.01,R082,2025
+p0094,3105,Campeche,2025,-91.19,18.40,no,registro_de_red,0.01,R082,2025
+p0095,3105,Campeche,2025,-90.76,18.53,no,registro_de_red,0.01,R082,2025
+p0096,3105,Campeche,2025,-90.73,18.94,no,registro_de_red,0.01,R082,2025
+p0097,3105,Campeche,2025,-90.81,18.61,no,registro_de_red,0.01,R082,2025
+p0098,3105,Campeche,2025,-90.63,18.86,no,registro_de_red,0.01,R082,2025
+p0099,3105,Campeche,2025,-90.63,18.86,no,registro_de_red,0.01,R082,2025
+p0100,3105,Campeche,2025,-90.73,18.91,no,registro_de_red,0.01,R082,2025
+p0101,3105,Campeche,2025,-90.74,18.80,no,registro_de_red,0.01,R082,2025
+p0102,3105,Campeche,2025,-90.74,18.74,no,registro_de_red,0.01,R082,2025
+p0103,3105,Campeche,2025,-90.76,18.70,no,registro_de_red,0.01,R082,2025
+p0104,3105,Campeche,2025,-90.97,18.72,no,registro_de_red,0.01,R082,2025
+p0105,3105,Campeche,2025,-90.97,18.74,no,registro_de_red,0.01,R082,2025
+p0106,3105,Campeche,2025,-90.93,18.78,no,registro_de_red,0.01,R082,2025
+p0107,3105,Campeche,2025,-91.01,18.83,no,registro_de_red,0.01,R082,2025
+p0108,3105,Campeche,2025,-90.97,18.91,no,registro_de_red,0.01,R082,2025
+p0109,3105,Campeche,2025,-90.91,19.18,no,registro_de_red,0.01,R082,2025
+p0110,3105,Campeche,2025,-90.62,19.27,no,registro_de_red,0.01,R082,2025
+p0111,3105,Campeche,2025,-90.62,19.26,no,registro_de_red,0.01,R082,2025
+p0112,3105,Campeche,2025,-90.61,19.26,no,registro_de_red,0.01,R082,2025
+p0113,3105,Campeche,2025,-90.66,19.48,no,registro_de_red,0.01,R082,2025
+p0114,3105,Campeche,2025,-90.58,19.50,no,registro_de_red,0.01,R082,2025
+p0115,3105,Campeche,2025,-90.58,19.50,no,registro_de_red,0.01,R082,2025
+p0116,3105,Campeche,2025,-90.51,19.50,no,registro_de_red,0.01,R082,2025
+p0117,3105,Campeche,2025,-90.45,19.51,no,registro_de_red,0.01,R082,2025
+p0118,3105,Campeche,2025,-90.32,19.67,no,registro_de_red,0.01,R082,2025
+p0119,3105,Campeche,2025,-90.32,19.58,no,registro_de_red,0.01,R082,2025
+p0120,3105,Campeche,2025,-90.22,19.62,no,registro_de_red,0.01,R082,2025
+p0121,3105,Campeche,2025,-90.35,19.73,no,registro_de_red,0.01,R082,2025
+p0122,3105,Campeche,2025,-90.43,19.84,no,registro_de_red,0.01,R082,2025
+p0123,3105,Campeche,2025,-89.84,19.75,no,registro_de_red,0.01,R082,2025
+p0124,3105,Campeche,2025,-89.97,19.73,no,registro_de_red,0.01,R082,2025
+p0125,3105,Campeche,2025,-90.08,19.73,no,registro_de_red,0.01,R082,2025
+p0126,3105,Campeche,2025,-90.24,19.80,no,registro_de_red,0.01,R082,2025
+p0127,3105,Campeche,2025,-90.22,19.77,no,registro_de_red,0.01,R082,2025
+p0128,3105,Campeche,2025,-90.50,19.77,no,registro_de_red,0.01,R082,2025
+p0129,3105,Campeche,2025,-90.46,19.69,no,registro_de_red,0.01,R082,2025
+p0130,3105,Campeche,2025,-90.42,19.66,no,registro_de_red,0.01,R082,2025
+p0131,3105,Campeche,2025,-90.49,19.61,no,registro_de_red,0.01,R082,2025
+p0132,3105,Campeche,2025,-90.63,19.63,no,registro_de_red,0.01,R082,2025
+p0133,3105,Campeche,2025,-90.63,19.63,no,registro_de_red,0.01,R082,2025
+p0134,3105,Campeche,2025,-90.68,19.64,no,registro_de_red,0.01,R082,2025
+p0135,3105,Campeche,2025,-90.67,19.63,no,registro_de_red,0.01,R082,2025
+p0136,3105,Campeche,2025,-90.73,19.13,no,registro_de_red,0.01,R082,2025
+p0137,3105,Campeche,2025,-90.70,19.53,no,registro_de_red,0.01,R082,2025
+p0138,3105,Campeche,2025,-90.70,19.53,no,registro_de_red,0.01,R082,2025
+p0139,3105,Campeche,2025,-90.67,19.35,no,registro_de_red,0.01,R082,2025
+p0140,3105,Campeche,2025,-91.01,18.82,no,registro_de_red,0.01,R082,2025
+p0141,3105,Campeche,2025,-90.51,19.50,no,registro_de_red,0.01,R082,2025
+p0142,3105,Campeche,2025,-90.67,19.46,no,registro_de_red,0.01,R082,2025
+p0143,3105,Campeche,2025,-90.54,17.92,no,registro_de_red,0.01,R082,2025
+p0144,3105,Campeche,2025,-90.60,17.89,no,registro_de_red,0.01,R082,2025
+p0145,3105,Campeche,2025,-90.66,17.90,no,registro_de_red,0.01,R082,2025
+p0146,3105,Campeche,2025,-90.66,17.90,no,registro_de_red,0.01,R082,2025
+p0147,3105,Campeche,2025,-90.78,17.89,no,registro_de_red,0.01,R082,2025
+p0148,3105,Campeche,2025,-90.74,18.29,no,registro_de_red,0.01,R082,2025
+p0149,3105,Campeche,2025,-90.74,18.29,no,registro_de_red,0.01,R082,2025
+p0150,3105,Campeche,2025,-90.74,18.24,no,registro_de_red,0.01,R082,2025
+p0151,3105,Campeche,2025,-90.71,18.09,no,registro_de_red,0.01,R082,2025
+p0152,3105,Campeche,2025,-90.82,18.06,no,registro_de_red,0.01,R082,2025
+p0153,3105,Campeche,2025,-90.74,17.96,no,registro_de_red,0.01,R082,2025
+p0154,3105,Campeche,2025,-90.88,18.02,no,registro_de_red,0.01,R082,2025
+p0155,3105,Campeche,2025,-91.03,18.14,no,registro_de_red,0.01,R082,2025
+p0156,3105,Campeche,2025,-90.87,17.97,no,registro_de_red,0.01,R082,2025
+p0157,3105,Campeche,2025,-90.57,17.86,no,registro_de_red,0.01,R082,2025
+p0158,3105,Campeche,2025,-90.81,17.91,no,registro_de_red,0.01,R082,2025
+p0159,3105,Campeche,2025,-90.45,17.87,no,registro_de_red,0.01,R082,2025
+p0160,3105,Campeche,2025,-90.45,17.86,no,registro_de_red,0.01,R082,2025
+p0161,3105,Campeche,2025,-90.91,18.91,no,registro_de_red,0.01,R082,2025
+p0162,3105,Campeche,2025,-90.75,18.92,no,registro_de_red,0.01,R082,2025
+p0163,3105,Campeche,2025,-90.98,18.81,no,registro_de_red,0.01,R082,2025
+p0164,3105,Campeche,2025,-90.72,18.97,no,registro_de_red,0.01,R082,2025
+p0165,3105,Campeche,2025,-90.82,18.69,no,registro_de_red,0.01,R082,2025
+p0166,3105,Campeche,2025,-90.93,18.62,no,registro_de_red,0.01,R082,2025
+p0167,3105,Campeche,2025,-90.87,18.62,no,registro_de_red,0.01,R082,2025
+p0168,3105,Campeche,2025,-91.06,18.73,no,registro_de_red,0.01,R082,2025
+p0169,3105,Campeche,2025,-90.89,18.79,no,registro_de_red,0.01,R082,2025
+p0170,3105,Campeche,2025,-90.96,18.63,no,registro_de_red,0.01,R082,2025
+p0171,3105,Campeche,2025,-90.76,18.53,no,registro_de_red,0.01,R082,2025
+p0172,3105,Campeche,2025,-90.86,18.59,no,registro_de_red,0.01,R082,2025
+p0173,3105,Campeche,2025,-90.92,18.67,no,registro_de_red,0.01,R082,2025
+p0174,3105,Campeche,2025,-90.72,18.61,no,registro_de_red,0.01,R082,2025
+p0175,3105,Campeche,2025,-90.75,18.60,no,registro_de_red,0.01,R082,2025
+p0176,3105,Campeche,2025,-90.73,18.74,no,registro_de_red,0.01,R082,2025
+p0177,3105,Campeche,2025,-90.09,18.52,no,registro_de_red,0.01,R082,2025
+p0178,3105,Campeche,2025,-90.98,18.66,no,registro_de_red,0.01,R082,2025
+p0179,3105,Campeche,2025,-90.98,18.71,no,registro_de_red,0.01,R082,2025
+p0180,3105,Campeche,2025,-90.98,18.70,no,registro_de_red,0.01,R082,2025
+p0181,3105,Campeche,2025,-90.78,18.63,no,registro_de_red,0.01,R082,2025
+p0182,3105,Campeche,2025,-90.81,18.83,no,registro_de_red,0.01,R082,2025
+p0183,3105,Campeche,2025,-90.84,18.85,no,registro_de_red,0.01,R082,2025
+p0184,3105,Campeche,2025,-90.76,18.70,no,registro_de_red,0.01,R082,2025
+p0185,3105,Campeche,2025,-90.08,18.71,no,registro_de_red,0.01,R082,2025
+p0186,3105,Campeche,2025,-90.74,18.80,no,registro_de_red,0.01,R082,2025
+p0187,3105,Campeche,2025,-90.97,18.74,no,registro_de_red,0.01,R082,2025
+p0188,3105,Campeche,2025,-91.04,18.59,no,registro_de_red,0.01,R082,2025
+p0189,3105,Campeche,2025,-90.94,18.87,no,registro_de_red,0.01,R082,2025
+p0190,3105,Campeche,2025,-90.96,18.79,no,registro_de_red,0.01,R082,2025
+p0191,3105,Campeche,2025,-90.92,18.79,no,registro_de_red,0.01,R082,2025
+p0192,3105,Campeche,2025,-90.93,18.81,no,registro_de_red,0.01,R082,2025
+p0193,3105,Campeche,2025,-90.73,18.90,no,registro_de_red,0.01,R082,2025
+p0194,3105,Campeche,2025,-90.91,18.57,no,registro_de_red,0.01,R082,2025
+p0195,3105,Campeche,2025,-91.05,18.63,no,registro_de_red,0.01,R082,2025
+p0196,3105,Campeche,2025,-90.81,18.79,no,registro_de_red,0.01,R082,2025
+p0197,3105,Campeche,2025,-90.81,18.61,no,registro_de_red,0.01,R082,2025
+p0198,3105,Campeche,2025,-90.73,18.94,no,registro_de_red,0.01,R082,2025
+p0199,3105,Campeche,2025,-90.69,18.60,no,registro_de_red,0.01,R082,2025
+p0200,3105,Quintana Roo,2025,-87.86,18.90,si,registro_de_red,0.01,R082,2025
+p0201,3105,Quintana Roo,2025,-87.78,18.82,si,registro_de_red,0.01,R082,2025
+p0202,3105,Quintana Roo,2025,-87.59,19.07,si,registro_de_red,0.01,R082,2025
+p0203,3105,Quintana Roo,2025,-87.64,18.95,si,registro_de_red,0.01,R082,2025
+p0204,3105,Quintana Roo,2025,-87.66,18.93,si,registro_de_red,0.01,R082,2025
+p0205,3105,Quintana Roo,2025,-87.66,18.89,si,registro_de_red,0.01,R082,2025
+p0206,3105,Quintana Roo,2025,-87.70,18.76,si,registro_de_red,0.01,R082,2025
+p0207,3105,Quintana Roo,2025,-87.72,18.72,si,registro_de_red,0.01,R082,2025
+p0208,3105,Quintana Roo,2025,-87.78,18.54,si,registro_de_red,0.01,R082,2025
+p0209,3105,Quintana Roo,2025,-87.73,18.76,si,registro_de_red,0.01,R082,2025
+p0210,3105,Quintana Roo,2025,-87.74,18.70,si,registro_de_red,0.01,R082,2025
+p0211,3105,Quintana Roo,2025,-87.79,18.54,no,registro_de_red,0.01,R082,2025
+p0212,3105,Quintana Roo,2025,-87.79,18.42,no,registro_de_red,0.01,R082,2025
+p0213,3105,Quintana Roo,2025,-87.86,18.28,no,registro_de_red,0.01,R082,2025
+p0214,3105,Quintana Roo,2025,-87.81,18.85,no,registro_de_red,0.01,R082,2025
+p0215,3105,Quintana Roo,2025,-87.09,21.04,si,registro_de_red,0.01,R082,2025
+p0216,3105,Quintana Roo,2025,-87.37,20.92,no,registro_de_red,0.01,R082,2025
+p0217,3105,Quintana Roo,2025,-87.60,20.86,si,registro_de_red,0.01,R082,2025
+p0218,3105,Quintana Roo,2025,-87.60,20.69,si,registro_de_red,0.01,R082,2025
+p0219,3105,Quintana Roo,2025,-87.73,20.50,si,registro_de_red,0.01,R082,2025
+p0220,3105,Quintana Roo,2025,-87.52,20.30,si,registro_de_red,0.01,R082,2025
+p0221,3105,Quintana Roo,2025,-87.41,20.37,no,registro_de_red,0.01,R082,2025
+p0222,3105,Quintana Roo,2025,-87.41,20.37,no,registro_de_red,0.01,R082,2025
+p0223,3105,Quintana Roo,2025,-87.42,20.39,no,registro_de_red,0.01,R082,2025
+p0224,3105,Quintana Roo,2025,-87.36,20.42,no,registro_de_red,0.01,R082,2025
+p0225,3105,Quintana Roo,2025,-87.39,20.45,si,registro_de_red,0.01,R082,2025
+p0226,3105,Quintana Roo,2025,-87.38,20.43,no,registro_de_red,0.01,R082,2025
+p0227,3105,Quintana Roo,2025,-86.92,20.82,no,registro_de_red,0.01,R082,2025
+p0228,3105,Quintana Roo,2025,-87.04,20.85,no,registro_de_red,0.01,R082,2025
+p0229,3105,Quintana Roo,2025,-87.13,20.93,si,registro_de_red,0.01,R082,2025
+p0230,3105,Quintana Roo,2025,-87.08,21.00,no,registro_de_red,0.01,R082,2025
+p0231,3105,Quintana Roo,2025,-87.11,20.98,si,registro_de_red,0.01,R082,2025
+p0232,3105,Quintana Roo,2025,-87.01,21.01,si,registro_de_red,0.01,R082,2025
+p0233,3105,Quintana Roo,2025,-87.21,20.98,si,registro_de_red,0.01,R082,2025
+p0234,3105,Quintana Roo,2025,-87.65,20.43,si,registro_de_red,0.01,R082,2025
+p0235,3105,Quintana Roo,2025,-87.59,20.36,si,registro_de_red,0.01,R082,2025
+p0236,3105,Quintana Roo,2025,-87.48,20.27,no,registro_de_red,0.01,R082,2025
+p0237,3105,Quintana Roo,2025,-87.45,20.21,si,registro_de_red,0.01,R082,2025
+p0238,3105,Quintana Roo,2025,-87.35,21.43,no,registro_de_red,0.01,R082,2025
+p0239,3105,Quintana Roo,2025,-87.35,21.38,no,registro_de_red,0.01,R082,2025
+p0240,3105,Quintana Roo,2025,-87.43,21.35,no,registro_de_red,0.01,R082,2025
+p0241,3105,Quintana Roo,2025,-87.36,20.42,no,registro_de_red,0.01,R082,2025
+p0242,3105,Quintana Roo,2025,-87.41,20.37,no,registro_de_red,0.01,R082,2025
+p0243,3105,Quintana Roo,2025,-87.41,20.38,no,registro_de_red,0.01,R082,2025
+p0244,3105,Quintana Roo,2025,-87.52,20.30,no,registro_de_red,0.01,R082,2025
+p0245,3105,Quintana Roo,2025,-87.46,20.38,no,registro_de_red,0.01,R082,2025
+p0246,3105,Quintana Roo,2025,-87.48,20.27,no,registro_de_red,0.01,R082,2025
+p0247,3105,Quintana Roo,2025,-87.49,20.26,no,registro_de_red,0.01,R082,2025
+p0248,3105,Yucatán,2025,-89.66,20.90,no,registro_de_red,0.01,R082,2025
+p0249,3105,Yucatán,2025,-89.65,20.95,no,registro_de_red,0.01,R082,2025
+p0250,3105,Yucatán,2025,-89.58,20.95,no,registro_de_red,0.01,R082,2025
+p0251,3105,Yucatán,2025,-89.62,20.96,no,registro_de_red,0.01,R082,2025
+p0252,3105,Yucatán,2025,-89.58,20.96,no,registro_de_red,0.01,R082,2025
+p0253,3105,Yucatán,2025,-89.73,20.97,no,registro_de_red,0.01,R082,2025
+p0254,3105,Yucatán,2025,-89.69,20.99,no,registro_de_red,0.01,R082,2025
+p0255,3105,Yucatán,2025,-89.65,21.01,no,registro_de_red,0.01,R082,2025
+p0256,3105,Yucatán,2025,-89.62,21.01,no,registro_de_red,0.01,R082,2025
+p0257,3105,Yucatán,2025,-89.59,21.00,no,registro_de_red,0.01,R082,2025
+p0258,3105,Yucatán,2025,-89.74,21.03,no,registro_de_red,0.01,R082,2025
+p0259,3105,Yucatán,2025,-89.71,21.07,no,registro_de_red,0.01,R082,2025
+p0260,3105,Yucatán,2025,-89.57,21.07,no,registro_de_red,0.01,R082,2025
+p0261,3105,Yucatán,2025,-89.52,21.10,no,registro_de_red,0.01,R082,2025
+p0262,3105,Yucatán,2025,-89.73,21.12,no,registro_de_red,0.01,R082,2025
+p0263,3105,Yucatán,2025,-89.77,21.13,no,registro_de_red,0.01,R082,2025
+p0264,3105,Yucatán,2025,-89.69,21.15,no,registro_de_red,0.01,R082,2025
+p0265,3105,Yucatán,2025,-89.79,20.90,no,registro_de_red,0.01,R082,2025
+p0266,3105,Yucatán,2025,-89.79,20.90,no,registro_de_red,0.01,R082,2025
+p0267,3105,Yucatán,2025,-89.79,20.90,no,registro_de_red,0.01,R082,2025
+p0268,3105,Yucatán,2025,-89.27,21.30,no,registro_de_red,0.01,R082,2025
+p0269,3105,Yucatán,2025,-89.28,21.23,no,registro_de_red,0.01,R082,2025
+p0270,3105,Yucatán,2025,-89.28,21.17,no,registro_de_red,0.01,R082,2025
+p0271,3105,Yucatán,2025,-88.91,21.35,no,registro_de_red,0.01,R082,2025
+p0272,3105,Yucatán,2025,-88.93,21.29,no,registro_de_red,0.01,R082,2025
+p0273,3105,Yucatán,2025,-88.94,21.21,no,registro_de_red,0.01,R082,2025
+p0274,3105,Yucatán,2025,-88.26,21.46,no,registro_de_red,0.01,R082,2025
+p0275,3105,Yucatán,2025,-88.26,21.38,no,registro_de_red,0.01,R082,2025
+p0276,3105,Yucatán,2025,-87.71,21.48,no,registro_de_red,0.01,R082,2025
+p0277,3105,Yucatán,2025,-87.72,21.41,no,registro_de_red,0.01,R082,2025
+p0278,3105,Yucatán,2025,-87.77,21.31,no,registro_de_red,0.01,R082,2025
+p0279,3105,Yucatán,2025,-90.22,20.64,no,registro_de_red,0.01,R082,2025
+p0280,3105,Yucatán,2025,-90.11,20.87,no,registro_de_red,0.01,R082,2025
+p0281,3105,Yucatán,2025,-89.97,20.97,no,registro_de_red,0.01,R082,2025
+p0282,3105,Yucatán,2025,-90.26,20.87,no,registro_de_red,0.01,R082,2025
+p0283,3105,Yucatán,2025,-90.00,21.10,no,registro_de_red,0.01,R082,2025
+p0284,3105,Yucatán,2025,-89.99,20.59,no,registro_de_red,0.01,R082,2025
+p0285,3105,Yucatán,2025,-90.01,20.52,no,registro_de_red,0.01,R082,2025
+p0286,3105,Yucatán,2025,-89.96,20.59,no,registro_de_red,0.01,R082,2025
+p0287,3105,Yucatán,2025,-89.93,20.55,no,registro_de_red,0.01,R082,2025
+p0288,3105,Yucatán,2025,-89.88,20.48,no,registro_de_red,0.01,R082,2025
+p0289,3105,Yucatán,2025,-89.91,20.57,no,registro_de_red,0.01,R082,2025
+p0290,3105,Yucatán,2025,-89.95,20.50,no,registro_de_red,0.01,R082,2025
+p0291,3105,Yucatán,2025,-89.89,20.61,no,registro_de_red,0.01,R082,2025
+p0292,3105,Yucatán,2025,-89.86,20.55,no,registro_de_red,0.01,R082,2025
+p0293,3105,Yucatán,2025,-89.87,20.51,no,registro_de_red,0.01,R082,2025
+p0294,3105,Yucatán,2025,-89.77,20.36,no,registro_de_red,0.01,R082,2025
+p0295,3105,Yucatán,2025,-89.82,20.54,no,registro_de_red,0.01,R082,2025
+p0296,3105,Yucatán,2025,-89.82,20.53,no,registro_de_red,0.01,R082,2025
+p0297,3105,Yucatán,2025,-89.79,20.44,no,registro_de_red,0.01,R082,2025
+p0298,3105,Yucatán,2025,-89.82,20.39,no,registro_de_red,0.01,R082,2025
+p0299,3105,Yucatán,2025,-89.81,20.39,no,registro_de_red,0.01,R082,2025
+p0300,3105,Yucatán,2025,-89.81,20.42,no,registro_de_red,0.01,R082,2025
+p0301,3105,Yucatán,2025,-89.82,20.51,no,registro_de_red,0.01,R082,2025
+p0302,3105,Yucatán,2025,-89.78,20.41,no,registro_de_red,0.01,R082,2025
+p0303,3105,Yucatán,2025,-89.78,20.36,no,registro_de_red,0.01,R082,2025
+p0304,3105,Yucatán,2025,-89.74,20.35,no,registro_de_red,0.01,R082,2025
+p0305,3105,Yucatán,2025,-89.72,20.57,no,registro_de_red,0.01,R082,2025
+p0306,3105,Yucatán,2025,-89.70,20.53,no,registro_de_red,0.01,R082,2025
+p0307,3105,Yucatán,2025,-89.88,20.50,no,registro_de_red,0.01,R082,2025
+p0308,3105,Yucatán,2025,-89.87,20.49,no,registro_de_red,0.01,R082,2025
+p0309,3105,Yucatán,2025,-89.92,20.53,no,registro_de_red,0.01,R082,2025
+p0310,3105,Yucatán,2025,-89.39,20.39,no,registro_de_red,0.01,R082,2025
+p0311,3105,Yucatán,2025,-89.59,20.49,no,registro_de_red,0.01,R082,2025
+p0312,3105,Yucatán,2025,-89.56,20.40,no,registro_de_red,0.01,R082,2025
+p0313,3105,Yucatán,2025,-89.62,20.97,no,registro_de_red,0.01,R082,2025
+p0314,3105,Yucatán,2025,-89.63,21.05,no,registro_de_red,0.01,R082,2025
+p0315,3105,Yucatán,2025,-89.63,21.06,no,registro_de_red,0.01,R082,2025
+p0316,3105,Yucatán,2025,-89.63,21.08,no,registro_de_red,0.01,R082,2025
+p0317,3105,Yucatán,2025,-89.66,21.10,no,registro_de_red,0.01,R082,2025
+p0318,3105,Yucatán,2025,-89.71,21.10,no,registro_de_red,0.01,R082,2025
+p0319,3105,Yucatán,2025,-89.73,21.12,no,registro_de_red,0.01,R082,2025
+p0320,3105,Yucatán,2025,-89.83,21.21,no,registro_de_red,0.01,R082,2025
+p0321,3105,Yucatán,2025,-89.81,21.25,no,registro_de_red,0.01,R082,2025
+p0322,3105,Yucatán,2025,-89.74,21.27,no,registro_de_red,0.01,R082,2025
+p0323,3105,Yucatán,2025,-89.66,21.29,no,registro_de_red,0.01,R082,2025
+p0324,3105,Yucatán,2025,-89.66,21.21,no,registro_de_red,0.01,R082,2025
+p0325,3105,Yucatán,2025,-89.64,21.14,no,registro_de_red,0.01,R082,2025
+p0326,3105,Yucatán,2025,-89.61,21.13,no,registro_de_red,0.01,R082,2025
+p0327,3105,Yucatán,2025,-89.58,21.10,no,registro_de_red,0.01,R082,2025
+p0328,3105,Yucatán,2025,-89.52,21.08,no,registro_de_red,0.01,R082,2025
+p0329,3105,Yucatán,2025,-89.52,21.14,no,registro_de_red,0.01,R082,2025
+p0330,3105,Yucatán,2025,-89.57,21.23,no,registro_de_red,0.01,R082,2025
+p0331,3105,Yucatán,2025,-89.58,21.26,no,registro_de_red,0.01,R082,2025
+p0332,3105,Yucatán,2025,-89.63,21.29,no,registro_de_red,0.01,R082,2025
+p0333,3105,Yucatán,2025,-89.56,21.04,no,registro_de_red,0.01,R082,2025
+p0334,3105,Yucatán,2025,-89.56,21.00,no,registro_de_red,0.01,R082,2025
+p0335,3105,Yucatán,2025,-89.54,20.97,no,registro_de_red,0.01,R082,2025
+p0336,3105,Yucatán,2025,-89.56,20.93,no,registro_de_red,0.01,R082,2025
+p0337,3105,Yucatán,2025,-89.50,20.88,no,registro_de_red,0.01,R082,2025
+p0338,3105,Yucatán,2025,-89.47,20.84,no,registro_de_red,0.01,R082,2025
+p0339,3105,Yucatán,2025,-89.45,20.81,no,registro_de_red,0.01,R082,2025
+p0340,3105,Yucatán,2025,-89.51,20.81,no,registro_de_red,0.01,R082,2025
+p0341,3105,Yucatán,2025,-89.56,20.82,no,registro_de_red,0.01,R082,2025
+p0342,3105,Yucatán,2025,-89.58,20.87,no,registro_de_red,0.01,R082,2025
+p0343,3105,Yucatán,2025,-89.63,20.82,no,registro_de_red,0.01,R082,2025
+p0344,3105,Yucatán,2025,-89.66,20.83,no,registro_de_red,0.01,R082,2025
+p0345,3105,Yucatán,2025,-89.65,20.87,no,registro_de_red,0.01,R082,2025
+p0346,3105,Yucatán,2025,-89.65,20.88,no,registro_de_red,0.01,R082,2025
+p0347,3105,Yucatán,2025,-89.68,20.88,no,registro_de_red,0.01,R082,2025
+p0348,3105,Yucatán,2025,-89.71,20.89,no,registro_de_red,0.01,R082,2025
+p0349,3105,Yucatán,2025,-89.79,20.90,no,registro_de_red,0.01,R082,2025
+p0350,3105,Yucatán,2025,-89.83,20.93,no,registro_de_red,0.01,R082,2025
+p0351,3105,Yucatán,2025,-89.81,21.00,no,registro_de_red,0.01,R082,2025
+p0352,3105,Yucatán,2025,-89.74,21.03,no,registro_de_red,0.01,R082,2025
+p0353,3105,Yucatán,2025,-89.71,21.02,no,registro_de_red,0.01,R082,2025
+p0354,3105,Yucatán,2025,-89.72,21.07,no,registro_de_red,0.01,R082,2025
+p0355,3105,Yucatán,2025,-89.72,21.08,no,registro_de_red,0.01,R082,2025
+p0356,3105,Yucatán,2025,-89.70,20.97,no,registro_de_red,0.01,R082,2025
+p0357,3105,Yucatán,2025,-89.67,20.93,no,registro_de_red,0.01,R082,2025
+p0358,3105,Yucatán,2025,-89.59,20.94,no,registro_de_red,0.01,R082,2025
+p0359,3105,Yucatán,2025,-89.64,21.05,no,registro_de_red,0.01,R082,2025
+p0360,3105,Yucatán,2025,-90.28,20.85,no,registro_de_red,0.01,R082,2025
+p0361,3105,Yucatán,2025,-90.22,20.64,no,registro_de_red,0.01,R082,2025
+p0362,3105,Yucatán,2025,-90.11,20.87,no,registro_de_red,0.01,R082,2025
+p0363,3105,Yucatán,2025,-89.97,20.97,no,registro_de_red,0.01,R082,2025
+p0364,3105,Yucatán,2025,-90.00,21.12,no,registro_de_red,0.01,R082,2025
+p0365,3105,Yucatán,2025,-89.65,20.95,no,registro_de_red,0.01,R082,2025
+p0366,3105,Yucatán,2025,-89.26,21.30,no,registro_de_red,0.01,R082,2025
+p0367,3105,Yucatán,2025,-89.28,21.23,no,registro_de_red,0.01,R082,2025
+p0368,3105,Yucatán,2025,-89.28,21.17,no,registro_de_red,0.01,R082,2025
+p0369,3105,Yucatán,2025,-88.90,21.35,no,registro_de_red,0.01,R082,2025
+p0370,3105,Yucatán,2025,-88.92,21.29,no,registro_de_red,0.01,R082,2025
+p0371,3105,Yucatán,2025,-88.93,21.22,no,registro_de_red,0.01,R082,2025
+p0372,3105,Yucatán,2025,-88.25,21.53,no,registro_de_red,0.01,R082,2025
+p0373,3105,Yucatán,2025,-88.25,21.46,no,registro_de_red,0.01,R082,2025
+p0374,3105,Yucatán,2025,-88.25,21.38,no,registro_de_red,0.01,R082,2025
+p0375,3105,Yucatán,2025,-87.71,21.48,no,registro_de_red,0.01,R082,2025
+p0376,3105,Yucatán,2025,-87.71,21.41,no,registro_de_red,0.01,R082,2025
+p0377,3105,Yucatán,2025,-87.77,21.31,no,registro_de_red,0.01,R082,2025
+p0378,3105,Yucatán,2025,-87.35,21.43,no,registro_de_red,0.01,R082,2025
+p0379,3105,Yucatán,2025,-87.35,21.38,no,registro_de_red,0.01,R082,2025
+p0380,3105,Yucatán,2025,-87.43,21.35,no,registro_de_red,0.01,R082,2025
+p0381,3105,Yucatán,2025,-89.64,21.05,si,registro_de_red,0.01,R082,2025
+p0382,3105,Yucatán,2025,-89.64,21.11,no,registro_de_red,0.01,R082,2025
+p0383,3105,Yucatán,2025,-89.65,21.18,si,registro_de_red,0.01,R082,2025
+p0384,3105,Yucatán,2025,-89.66,21.23,si,registro_de_red,0.01,R082,2025
+p0385,3105,Yucatán,2025,-89.40,21.10,no,registro_de_red,0.01,R082,2025
+p0386,3105,Yucatán,2025,-89.29,21.11,no,registro_de_red,0.01,R082,2025
+p0387,3105,Yucatán,2025,-89.36,21.17,no,registro_de_red,0.01,R082,2025
+p0388,3105,Yucatán,2025,-89.39,21.19,no,registro_de_red,0.01,R082,2025
+p0389,3105,Yucatán,2025,-89.46,21.10,no,registro_de_red,0.01,R082,2025
+p0390,3105,Yucatán,2025,-89.45,21.14,no,registro_de_red,0.01,R082,2025
+p0391,3105,Yucatán,2025,-89.66,20.98,si,registro_de_red,0.01,R082,2025
+p0392,3105,Yucatán,2025,-89.93,20.88,no,registro_de_red,0.01,R082,2025
+p0393,3105,Yucatán,2025,-89.45,21.18,no,registro_de_red,0.01,R082,2025
+p0394,3105,Yucatán,2025,-89.66,20.90,no,registro_de_red,0.01,R082,2025
+p0395,3105,Yucatán,2025,-89.65,20.95,si,registro_de_red,0.01,R082,2025
+p0396,3105,Yucatán,2025,-89.58,20.95,no,registro_de_red,0.01,R082,2025
+p0397,3105,Yucatán,2025,-89.95,20.96,no,registro_de_red,0.01,R082,2025
+p0398,3105,Yucatán,2025,-89.58,20.96,no,registro_de_red,0.01,R082,2025
+p0399,3105,Yucatán,2025,-89.73,20.97,no,registro_de_red,0.01,R082,2025
+p0400,3105,Yucatán,2025,-89.69,20.99,no,registro_de_red,0.01,R082,2025
+p0401,3105,Yucatán,2025,-89.65,21.01,no,registro_de_red,0.01,R082,2025
+p0402,3105,Yucatán,2025,-89.62,21.01,no,registro_de_red,0.01,R082,2025
+p0403,3105,Yucatán,2025,-89.59,21.00,no,registro_de_red,0.01,R082,2025
+p0404,3105,Yucatán,2025,-89.74,21.03,no,registro_de_red,0.01,R082,2025
+p0405,3105,Yucatán,2025,-89.71,21.07,no,registro_de_red,0.01,R082,2025
+p0406,3105,Yucatán,2025,-89.57,21.07,no,registro_de_red,0.01,R082,2025
+p0407,3105,Yucatán,2025,-89.52,21.10,no,registro_de_red,0.01,R082,2025
+p0408,3105,Yucatán,2025,-89.73,21.12,si,registro_de_red,0.01,R082,2025
+p0409,3105,Yucatán,2025,-89.76,21.13,no,registro_de_red,0.01,R082,2025
+p0410,3105,Yucatán,2025,-89.69,21.15,si,registro_de_red,0.01,R082,2025
+p0411,3105,Yucatán,2025,-89.58,21.14,no,registro_de_red,0.01,R082,2025
+p0412,3105,Yucatán,2025,-89.54,21.18,no,registro_de_red,0.01,R082,2025
+p0413,3105,Yucatán,2025,-89.55,21.22,no,registro_de_red,0.01,R082,2025

@@ -1,0 +1,32 @@
+{
+  "resultado": "APROBADO",
+  "navegador": "159.0.8154.6",
+  "visor": {
+    "cargado": true,
+    "puntos": 39922,
+    "sha256": "cbb522debb1bcefb87dffd514fd337300bedd06adab817146f5dfbd519c0576b",
+    "frames": 1,
+    "errorWebGL": 0,
+    "exageracion": 1,
+    "clase": 0
+  },
+  "pixeles_puntos": 81951,
+  "mapa_local": true,
+  "brujula_verificada": true,
+  "cenote": "Captura auténtica Heidelberg; malla interactiva pendiente",
+  "movil_sin_desborde": true,
+  "escenas_d3_verificadas": 3,
+  "errores_javascript": [],
+  "fallos_http": [],
+  "solicitudes_externas": [],
+  "capturas": [
+    {
+      "ruta": "booklet/img/lidar-contexto-f46.png",
+      "sha256": "be965a3bee28043128fbbf3356e37b743a618ff6dfecfe0d0db334c1c6d0f34b"
+    },
+    {
+      "ruta": "booklet/img/cenote-vulnerabilidad-f46.png",
+      "sha256": "6ff50bb1bc1d26e74b4f704252dc119a00cb8deac60c302b08458c069d8c0e1b"
+    }
+  ]
+}

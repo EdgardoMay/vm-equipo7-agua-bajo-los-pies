@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>El Zapote · vista del modelo Hells Bells y vulnerabilidad</title>
+<link rel="stylesheet" href="visor.css">
+<body>
+<header><p class="ceja">UPY · EQUIPO 7 · CONTEXTO DEL SUBSUELO</p>
+<h1>Un cenote real, una pregunta sobre vulnerabilidad</h1>
+<p>Hells Bells, cenote El Zapote, <strong>Quintana Roo</strong>. Esta vista procede de un modelo fotogramétrico de la <strong>Universidad de Heidelberg</strong>; no corresponde al recorte LiDAR de Mérida.</p></header>
+<nav class="modulos" aria-label="Módulos"><a href="index.html">01 · Superficie LiDAR</a><a href="cenote.html" aria-current="page">02 · Cenote y vulnerabilidad</a></nav>
+<main id="captura-cenote" class="cenote-layout">
+<figure class="vista-modelo">
+<img src="recursos/hells-bells-vista.png" alt="Captura auténtica del modelo fotogramétrico de espeleotemas Hells Bells en El Zapote, Quintana Roo">
+<figcaption><span class="etiqueta-estado">Captura del modelo 3D · malla interactiva pendiente</span>
+<p>No es una fotografía del recorte LiDAR ni un modelo creado por el equipo. Es la vista PNG original del modelo documentado por Heidelberg, conservada sin cambios.</p>
+<p class="credito-modelo">Simon Michael Ritter, Christian Seitz, Winniwarter Lukas (grafía del registro), Bernhard Höfle, Jerónimo Avilés Olguín y Wolfgang Stinnesbeck · Universidad de Heidelberg · <a href="https://doi.org/10.11588/heidicon/1264341">DOI 10.11588/heidicon/1264341</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p></figcaption>
+</figure>
+<section class="tarjeta cenote-texto"><p class="ceja">Distinguir observación e interpretación</p><h2>La forma no mide la calidad del agua</h2>
+<p>El modelo documenta formas subacuáticas mediante fotogrametría. Su apariencia y color no permiten determinar contaminación.</p>
+<p>No tenemos en los datos del proyecto una medición verificable que permita clasificar este cenote como contaminado. Tampoco se ha probado una conexión entre una fosa particular y El Zapote.</p>
+<div class="alcance"><h3>¿Por qué hablar de vulnerabilidad?</h3><p>En un medio kárstico, la infiltración puede conectar actividades de la superficie con el agua subterránea. Es una posibilidad regional que requiere estudios para evaluar cada sitio.</p></div>
+<p class="nota">Fuente conceptual: estudio técnico de CONAGUA del acuífero 3105, publicado en el DOF. No se aplica su diagnóstico regional como medición puntual de El Zapote.</p>
+<details><summary>Estado técnico del modelo</summary><p class="nota">Se verificó la vista original y su atribución. No se descargó ni abrió la malla: NXZ de 273,824,000 bytes o PLY de 1,192,805,845 bytes. No hay conversión GLB ni AR probados, escala física calibrada o visor de malla local. Se conserva una alternativa documental mínima.</p></details>
+</section>
+<section class="tarjeta ruta-conceptual" aria-labelledby="ruta-titulo">
+<p class="ceja">Una ruta posible, no un trazado observado</p><h2 id="ruta-titulo">De la superficie al agua: qué habría que investigar</h2>
+<div class="concepto-scroll"><svg viewBox="0 0 1120 230" role="img" aria-labelledby="concepto-titulo concepto-desc">
+<title id="concepto-titulo">Esquema conceptual de infiltración potencial en un medio kárstico</title>
+<desc id="concepto-desc">Fosa o tanque séptico, posible infiltración, roca kárstica y conexión potencial con acuífero o cenote. No representa geometría, flujo o contaminación medidos en El Zapote.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#600d8b"/></marker></defs>
+<g fill="#f2edf6" stroke="#d1c2db"><rect x="15" y="34" width="235" height="115" rx="16"/><rect x="300" y="34" width="235" height="115" rx="16"/><rect x="585" y="34" width="235" height="115" rx="16"/><rect x="870" y="34" width="235" height="115" rx="16"/></g>
+<g font-family="Outfit,sans-serif" text-anchor="middle" fill="#600d8b" font-size="23" font-weight="600"><text x="132" y="78">Fosa / tanque</text><text x="132" y="107">séptico</text><text x="417" y="78">Infiltración</text><text x="417" y="107">potencial</text><text x="702" y="78">Roca kárstica</text><text x="702" y="107">poros y fracturas</text><text x="987" y="78">Acuífero /</text><text x="987" y="107">cenote</text></g>
+<g stroke="#600d8b" stroke-width="2.5" stroke-dasharray="5 6" marker-end="url(#punta)"><path d="M258 92 H287"/><path d="M543 92 H572"/><path d="M828 92 H857"/></g>
+<text x="560" y="190" text-anchor="middle" font-family="Outfit,sans-serif" font-size="19" fill="#514658">Flechas = relaciones conceptuales; no dirección, distancia ni velocidad medidas.</text>
+</svg></div>
+<p class="advertencia"><strong>Esquema conceptual; no representa una medición directa de contaminación en este cenote.</strong> No toda fosa presenta la misma condición: se necesitan datos de diseño, mantenimiento, hidrogeología y calidad del agua para evaluar un sitio.</p>
+<p class="nota"><a href="https://sidof.segob.gob.mx/notas/docFuente/5312870">Referencia institucional sobre vulnerabilidad regional</a> · <a href="recursos/FUENTES_CONTEXTO.json">Fuentes locales y transformaciones</a>. El esquema no es una reconstrucción 3D ni una observación propia de campo.</p>
+</section>
+</main>
+<footer><p>Vista Heidelberg y adaptación documental: CC BY-SA 4.0, con autores y cambios declarados. No se genera QR hasta disponer de una URL pública funcional.</p></footer>
+</body></html>

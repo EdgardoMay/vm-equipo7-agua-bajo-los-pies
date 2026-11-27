@@ -1,0 +1,5 @@
+recurso,version,url_origen,bytes,sha256,licencia,distribucion
+booklet/assets/d3-7.9.0.min.js,7.9.0,https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js,279706,f2094bbf6141b359722c4fe454eb6c4b0f0e42cc10cc7af921fc158fceb86539,ISC,INCLUIDA_LOCAL
+booklet/assets/D3-LICENSE.txt,7.9.0,https://cdn.jsdelivr.net/npm/d3@7.9.0/LICENSE,731,3e6849627f74ff73c257a3ae1efb574015d94fc1035c05ec3c15805165efcbc4,ISC,INCLUIDA_LOCAL
+booklet/assets/outfit.ttf,Copia Outfit fijada por SHA-256; upstream main no inmutable,https://raw.githubusercontent.com/google/fonts/main/ofl/outfit/Outfit%5Bwght%5D.ttf,110884,fc7287273e66929776e2ba54f144fe699080bec29f61bf649d70d871468aeade,SIL OFL 1.1,INCLUIDA_LOCAL
+booklet/assets/Outfit-OFL.txt,Copia Outfit fijada por SHA-256; upstream main no inmutable,https://raw.githubusercontent.com/google/fonts/main/ofl/outfit/OFL.txt,4389,c676351bf8576b9aba743cd5eaa8c0e7ee0d51f805d720447b4df4ddb6a2e416,SIL OFL 1.1,INCLUIDA_LOCAL

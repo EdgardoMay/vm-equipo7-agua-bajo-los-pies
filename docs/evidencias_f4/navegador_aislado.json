@@ -1,0 +1,44 @@
+{
+  "resultado": "APROBADO",
+  "aislamiento": "Copia publicable sin laboratorio adyacente; HTTP raíz de copia; solicitudes externas bloqueadas",
+  "navegador": "159.0.8154.6",
+  "pruebas_paquete_sin_site_packages": 8,
+  "escenas": [
+    {
+      "escena": 1,
+      "registros": 12,
+      "cifra": "78.81%",
+      "http": 200
+    },
+    {
+      "escena": 2,
+      "registros": 17,
+      "cifra": "1.11%",
+      "http": 200
+    },
+    {
+      "escena": 3,
+      "registros": 65,
+      "cifra": "7.51%",
+      "http": 200
+    }
+  ],
+  "paginas_impresion": 4,
+  "visor": {
+    "cargado": true,
+    "puntos": 39922,
+    "sha256": "cbb522debb1bcefb87dffd514fd337300bedd06adab817146f5dfbd519c0576b",
+    "frames": 1,
+    "errorWebGL": 0,
+    "exageracion": 1,
+    "clase": 0
+  },
+  "pixeles_puntos": 93001,
+  "interacciones_visor": [
+    "clase 8",
+    "restablecer"
+  ],
+  "errores_javascript": [],
+  "fallos_http": [],
+  "solicitudes_externas": []
+}

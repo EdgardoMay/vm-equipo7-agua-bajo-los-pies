@@ -1,0 +1,26 @@
+test_drenaje_recalculo_y_suma_estados (test_f2.DatosF2.test_drenaje_recalculo_y_suma_estados) ... ok
+test_esquemas_fuentes_privacidad_y_claves_unicas (test_f2.DatosF2.test_esquemas_fuentes_privacidad_y_claves_unicas) ... ok
+test_integridad_originales_y_productos (test_f2.DatosF2.test_integridad_originales_y_productos) ... ok
+test_lidar_cada_punto_deriva_de_observacion (test_f2.DatosF2.test_lidar_cada_punto_deriva_de_observacion) ... ok
+test_linaje_y_documentacion_corresponden_a_productos (test_f2.DatosF2.test_linaje_y_documentacion_corresponden_a_productos) ... ok
+test_pozos_desde_original_y_mediana_sin_imputacion (test_f2.DatosF2.test_pozos_desde_original_y_mediana_sin_imputacion) ... ok
+test_presion_recalculada_y_balance (test_f2.DatosF2.test_presion_recalculada_y_balance) ... ok
+test_urbano_no_inventa_serie_de_crecimiento (test_f2.DatosF2.test_urbano_no_inventa_serie_de_crecimiento) ... ok
+test_esquema_final_privacidad_tamano_y_rutas (test_f3.BookletF3.test_esquema_final_privacidad_tamano_y_rutas) ... ok
+test_licencias_y_dependencias_fijadas (test_f3.BookletF3.test_licencias_y_dependencias_fijadas) ... ok
+test_seleccion_final_solo_3105_y_sin_profundidad (test_f3.BookletF3.test_seleccion_final_solo_3105_y_sin_profundidad) ... ok
+test_sin_estadisticas_manuales_en_javascript_propio (test_f3.BookletF3.test_sin_estadisticas_manuales_en_javascript_propio) ... ok
+test_tres_cifras_recalculadas_en_ficha (test_f3.BookletF3.test_tres_cifras_recalculadas_en_ficha) ... ok
+test_congelacion_integra_f3 (test_publicacion_f4.PublicacionF4.test_congelacion_integra_f3) ... ok
+test_dependencias_solo_paquete (test_publicacion_f4.PublicacionF4.test_dependencias_solo_paquete) ... ok
+test_escena_dos_no_crecimiento_aceptacion_pendiente (test_publicacion_f4.PublicacionF4.test_escena_dos_no_crecimiento_aceptacion_pendiente) ... ok
+test_fuentes_y_linaje_resuelven (test_publicacion_f4.PublicacionF4.test_fuentes_y_linaje_resuelven) ... ok
+test_gitignore_excluye_laboratorio_y_permite_entrega (test_publicacion_f4.PublicacionF4.test_gitignore_excluye_laboratorio_y_permite_entrega) ... ok
+test_lidar_binario_licencia_y_limites (test_publicacion_f4.PublicacionF4.test_lidar_binario_licencia_y_limites) ... ok
+test_privacidad_credenciales_y_peso (test_publicacion_f4.PublicacionF4.test_privacidad_credenciales_y_peso) ... ok
+test_tres_cifras_y_categorias_csv (test_publicacion_f4.PublicacionF4.test_tres_cifras_y_categorias_csv) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 1.150s
+
+OK

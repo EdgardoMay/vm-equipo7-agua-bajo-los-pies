@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>El agua bajo los pies · Nube LiDAR real</title>
+<link rel="stylesheet" href="visor.css">
+<body>
+<header><p class="ceja">UPY · EQUIPO 7 · EXPLORADOR LOCAL</p><h1>Relieve observado en Yucatán</h1>
+<p>Nube LiDAR real de 2013, reprocesada en 2026. Explora una porción de terreno al sur de Mérida.</p></header>
+<nav class="modulos" aria-label="Módulos"><a href="index.html" aria-current="page">01 · Superficie LiDAR</a><a class="secundario" href="cenote.html">Referencia secundaria · Hells Bells</a></nav>
+<main id="captura-lidar">
+<div class="columna-nube">
+<section class="escenario" aria-label="Visor tridimensional">
+<canvas id="nube" tabindex="0" aria-label="Nube de puntos. Arrastra para girar; rueda para acercar. Controles también disponibles a la derecha."></canvas>
+<div class="brujula" aria-label="Norte de cuadrícula según el giro de la vista"><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="33" fill="#ffffffed" stroke="#d1c2db"/><g id="flecha-norte"><path d="M40 13 L31 39 L40 34 L49 39Z" fill="#600d8b"/><path d="M40 34 V63" stroke="#600d8b" stroke-width="2"/></g><text x="40" y="10" text-anchor="middle" fill="#600d8b" font-size="12">N</text></svg><span>N de cuadrícula</span></div>
+<div id="estado" role="status">Cargando puntos observados…</div>
+<p class="instruccion">Arrastra para girar · rueda para acercar · escala vertical real al iniciar</p>
+</section>
+<aside class="herramientas">
+<h2>Explorar el terreno</h2><p class="nota">La flecha orienta la vista. El relieve conserva su escala vertical al iniciar.</p>
+<label for="giro">Giro horizontal</label><input id="giro" type="range" min="-180" max="180" value="25">
+<label for="inclinacion">Inclinación</label><input id="inclinacion" type="range" min="5" max="85" value="55">
+<label for="zoom">Acercamiento</label><input id="zoom" type="range" min="0.5" max="4" value="1" step="0.05">
+<label for="vertical">Exageración vertical <output id="factor">1×</output></label>
+<input id="vertical" type="range" min="1" max="10" value="1" step="1">
+<p class="nota">La exageración cambia solo la vista. Las alturas del archivo permanecen intactas.</p>
+<label for="clase">Puntos visibles</label><select id="clase"><option value="0">Todos</option><option value="2">Suelo · clase 2</option><option value="8">Próximos al suelo · clase 8</option></select>
+<button id="restablecer">Restablecer vista</button>
+<dl id="resumen"></dl>
+<p><span class="suelo">Morado: suelo</span><br><span class="cercano">Oro: próximos al suelo</span></p>
+<p class="nota">El LiDAR aéreo muestra superficie. Esta prueba no mide cuevas ni profundidad del acuífero y no confirma cobertura de un cenote concreto.</p>
+</aside>
+</div>
+<section class="contexto-geografico" aria-labelledby="titulo-contexto">
+<p class="ceja">De la región a una tesela</p><h2 id="titulo-contexto">¿Dónde estamos mirando?</h2>
+<img src="recursos/mapa-yucatan.svg" alt="Contorno de Yucatán con la tesela al sur de Mérida; símbolo de localización ampliado"/>
+<p class="nota">El círculo ubica la tesela; no es el tamaño real del área observada. «Zona sur de Mérida» es una referencia regional, no un límite urbano.</p>
+<img src="recursos/detalle-recorte.svg" alt="Envolvente real del recorte LiDAR: 412.85 metros este-oeste por 401.06 metros norte-sur"/>
+<p class="nota">El rectángulo procede de los extremos del LAZ original. No representa una parcela, un cenote ni la huella exacta de los puntos.</p>
+<div class="alcance"><h3>Lo que sí vemos</h3><p>Retornos láser del terreno y puntos próximos al suelo, medidos en 2013 y reclasificados en 2026. La nube permite explorar una superficie parcial.</p><h3>Lo que no vemos</h3><p>No se observan cavernas sumergidas, calidad del agua ni contaminación. El recorte no se ha vinculado a un cenote inventariado.</p></div>
+<p class="nota">Contorno: INEGI / geoBoundaries, 2020, CC BY 3.0 IGO. Mapa generalizado de localización. <a href="recursos/FUENTES_CONTEXTO.json">Procedencia y transformaciones locales</a>.</p>
+</section>
+</main>
+<footer><p id="credito"></p><p><a href="https://doi.org/10.5069/G9TH8JX9">Fuente y DOI</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · NASA y OpenTopography corresponden al mismo levantamiento.</p></footer>
+<script src="visor.js"></script>
+</body>
+</html>

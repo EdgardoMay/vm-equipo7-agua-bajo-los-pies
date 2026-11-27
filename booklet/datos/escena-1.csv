@@ -1,0 +1,13 @@
+territorio,codigo_territorial,anio,destino_drenaje,viviendas,viviendas_total,porcentaje,unidad,fuente_id,fecha_corte
+México,00,2020,red_publica,27445659,35156897,78.066215571,viviendas_y_porcentaje,R076,2020
+México,00,2020,fosa_tanque_septico,5678333,35156897,16.151405512,viviendas_y_porcentaje,R076,2020
+México,00,2020,barranca_grieta,307962,35156897,0.875964679,viviendas_y_porcentaje,R076,2020
+México,00,2020,rio_lago_mar,132100,35156897,0.375744196,viviendas_y_porcentaje,R076,2020
+México,00,2020,sin_drenaje,1498766,35156897,4.263078166,viviendas_y_porcentaje,R076,2020
+México,00,2020,no_especificado,94077,35156897,0.267591875,viviendas_y_porcentaje,R076,2020
+Yucatán,31,2020,red_publica,85720,656907,13.049031294,viviendas_y_porcentaje,R076,2020
+Yucatán,31,2020,fosa_tanque_septico,517693,656907,78.807654660,viviendas_y_porcentaje,R076,2020
+Yucatán,31,2020,barranca_grieta,2107,656907,0.320745555,viviendas_y_porcentaje,R076,2020
+Yucatán,31,2020,rio_lago_mar,107,656907,0.016288455,viviendas_y_porcentaje,R076,2020
+Yucatán,31,2020,sin_drenaje,50040,656907,7.617516635,viviendas_y_porcentaje,R076,2020
+Yucatán,31,2020,no_especificado,1240,656907,0.188763402,viviendas_y_porcentaje,R076,2020

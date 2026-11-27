@@ -1,0 +1,545 @@
+{
+  "fase": "F4 antes de F4.6",
+  "archivos": [
+    {
+      "ruta": ".gitignore",
+      "rol": "Instrucciones o exclusiones del repositorio",
+      "bytes": "826",
+      "sha256": "b2fc9c06520e3b64cee755e3f16b3b30d8483879d2d48e2c3155c2f7a0e252cb"
+    },
+    {
+      "ruta": "README.md",
+      "rol": "Instrucciones o exclusiones del repositorio",
+      "bytes": "3234",
+      "sha256": "48395cc11ebc8a42f54656a4ffbe6fa63c539cea1b1c38b2c91d25845d11676d"
+    },
+    {
+      "ruta": "booklet/README.md",
+      "rol": "Booklet definitivo y recursos de visualización",
+      "bytes": "912",
+      "sha256": "d574676edfaa1608ace7f5f6c1b38d4d27d871e1b8b5307c2be91fafb9a8f79f"
+    },
+    {
+      "ruta": "booklet/assets/D3-LICENSE.txt",
+      "rol": "Booklet definitivo y recursos de visualización",
+      "bytes": "731",
+      "sha256": "3e6849627f74ff73c257a3ae1efb574015d94fc1035c05ec3c15805165efcbc4"
+    },
+    {
+      "ruta": "booklet/assets/Outfit-OFL.txt",
+      "rol": "Booklet definitivo y recursos de visualización",
+      "bytes": "4389",
+      "sha256": "c676351bf8576b9aba743cd5eaa8c0e7ee0d51f805d720447b4df4ddb6a2e416"
+    },
+    {
+      "ruta": "booklet/assets/booklet.css",
+      "rol": "Booklet definitivo y recursos de visualización",
+      "bytes": "3694",
+      "sha256": "9fba34aeb4f82c7862dc7c3a8d7c6dfa5876183d951187eb693cc123e0e06f74"
+    },
+    {
+      "ruta": "booklet/assets/capitulo.js",
+      "rol": "Booklet definitivo y recursos de visualización",
+      "bytes": "209",
+      "sha256": "967e46998c4b0f99a32f9b6a98c62d38fd0d75e5540a76680a1aa6d535532f39"
+    },
+    {
+      "ruta": "booklet/assets/d3-7.9.0.min.js",
+      "rol": "Booklet definitivo y recursos de visualización",
+      "bytes": "279706",
+      "sha256": "f2094bbf6141b359722c4fe454eb6c4b0f0e42cc10cc7af921fc158fceb86539"
+    },
+    {
+      "ruta": "booklet/assets/outfit.ttf",
+      "rol": "Booklet definitivo y recursos de visualización",
+      "bytes": "110884",
+      "sha256": "fc7287273e66929776e2ba54f144fe699080bec29f61bf649d70d871468aeade"
+    },
+    {
+      "ruta": "booklet/datos/FUENTES.md",
+      "rol": "Booklet definitivo y recursos de visualización",
+      "bytes": "9922",
+      "sha256": "0e7d071c3cb0bd42d31b3d3cff166701a9487029178581c3dbefa8a322c38172"
+    },
+    {
+      "ruta": "booklet/datos/escena-1.csv",
+      "rol": "Booklet definitivo y recursos de visualización",
+      "bytes": "1211",
+      "sha256": "94c0320a5a778613000153bd9259287eb7e3d8425544b3a9db39661c60f01026"
+    },
+    {
+      "ruta": "booklet/datos/escena-2.csv",
+      "rol": "Booklet definitivo y recursos de visualización",
+      "bytes": "3638",
+      "sha256": "3285c2ceefa2194e915cff4347ceee87b0679c3f45bbd13b7810080159566828"
+    },
+    {
+      "ruta": "booklet/datos/escena-3.csv",
+      "rol": "Booklet definitivo y recursos de visualización",
+      "bytes": "11736",
+      "sha256": "cac4374ed6a1d7a0556dcf3b9ff04c5e687a77c237d0b8489d71c3c3661024cc"
+    },
+    {
+      "ruta": "booklet/ficha.md",
+      "rol": "Booklet definitivo y recursos de visualización",
+      "bytes": "3979",
+      "sha256": "e6421846b4ac6247b0d1645372ce275e6ea0e3b65ee250d193742817988a91b0"
+    },
+    {
+      "ruta": "booklet/graficas/escena-1.html",
+      "rol": "Booklet definitivo y recursos de visualización",
+      "bytes": "845",
+      "sha256": "f3f14558fa87a4951d0a5f5f35752cec189c5dc8ecc5cb8bceb7fa98706fbce9"
+    },
+    {
+      "ruta": "booklet/graficas/escena-1.js",
+      "rol": "Booklet definitivo y recursos de visualización",
+      "bytes": "115",
+      "sha256": "ac858f06ea676631ee5f0b061c45cd4ac14a0463e9844eea73a83f6e100676a4"
+    },
+    {
+      "ruta": "booklet/graficas/escena-2.html",
+      "rol": "Booklet definitivo y recursos de visualización",
+      "bytes": "845",
+      "sha256": "880521d555b52c4caf5b05c4ed81bc4552252bc0d81dcab067dc83e05b4abc93"
+    },
+    {
+      "ruta": "booklet/graficas/escena-2.js",
+      "rol": "Booklet definitivo y recursos de visualización",
+      "bytes": "115",
+      "sha256": "ac858f06ea676631ee5f0b061c45cd4ac14a0463e9844eea73a83f6e100676a4"
+    },
+    {
+      "ruta": "booklet/graficas/escena-3.html",
+      "rol": "Booklet definitivo y recursos de visualización",
+      "bytes": "845",
+      "sha256": "bac8dda6da432e99814b433e97db1351435b055b959e49c990d67d71662caeb5"
+    },
+    {
+      "ruta": "booklet/graficas/escena-3.js",
+      "rol": "Booklet definitivo y recursos de visualización",
+      "bytes": "115",
+      "sha256": "ac858f06ea676631ee5f0b061c45cd4ac14a0463e9844eea73a83f6e100676a4"
+    },
+    {
+      "ruta": "booklet/graficas/escenas.js",
+      "rol": "Booklet definitivo y recursos de visualización",
+      "bytes": "11273",
+      "sha256": "06d2a5929f661cd2aeee04e064765256a14ead6883c3781cb07b1b158aeadaba"
+    },
+    {
+      "ruta": "booklet/img/CREDITOS.md",
+      "rol": "Booklet definitivo y recursos de visualización",
+      "bytes": "1917",
+      "sha256": "5452c9d854fa7cc1ef7589972e101b8cb0df3cd4b5f4f02c3e1fa7b481e8bb3b"
+    },
+    {
+      "ruta": "booklet/img/relieve-lidar.png",
+      "rol": "Booklet definitivo y recursos de visualización",
+      "bytes": "257768",
+      "sha256": "ffb459607d45367870bce2787371ddf511ceb33bac1c335991d307ca83bcb7c4"
+    },
+    {
+      "ruta": "booklet/index.html",
+      "rol": "Booklet definitivo y recursos de visualización",
+      "bytes": "3659",
+      "sha256": "6e5f938085b743133678a6412d00f8831bbe86487b183ef1c410f786f92067ce"
+    },
+    {
+      "ruta": "docs/archivos_recuperados_f1.csv",
+      "rol": "Documentación, inventario o trazabilidad",
+      "bytes": "19159",
+      "sha256": "5bdc01af962ee42a28558a9a027c2230e06df57b9e4235120c0baddcc6abed62"
+    },
+    {
+      "ruta": "docs/auditoria_f1.md",
+      "rol": "Documentación, inventario o trazabilidad",
+      "bytes": "11858",
+      "sha256": "8aaf8d78a81fdfef844be0709eec52228cc9652daae5737aaf8c4e401cb74073"
+    },
+    {
+      "ruta": "docs/auditoria_lidar_3d.md",
+      "rol": "Documentación, inventario o trazabilidad",
+      "bytes": "7830",
+      "sha256": "4bb52d08db05eed84131c20430027525ed075c9444768d66b8ad9621a1165046"
+    },
+    {
+      "ruta": "docs/auditoria_publicacion.md",
+      "rol": "Documentación, inventario o trazabilidad",
+      "bytes": "10475",
+      "sha256": "3129996dc0990b393ac98afb6f68791106329d63d28445b388f8e153ef343fef"
+    },
+    {
+      "ruta": "docs/catalogo_fuentes.csv",
+      "rol": "Documentación, inventario o trazabilidad",
+      "bytes": "233468",
+      "sha256": "507f0889a74aedc00c6544054587dda3a2a0660a25c6821724559f38373f3759"
+    },
+    {
+      "ruta": "docs/dependencias_publicacion.csv",
+      "rol": "Documentación, inventario o trazabilidad",
+      "bytes": "940",
+      "sha256": "c382071f6c55e10f9ac45c82efb4fd360141c857e53170ec5a6808d6052464b7"
+    },
+    {
+      "ruta": "docs/diario_validaciones.md",
+      "rol": "Documentación, inventario o trazabilidad",
+      "bytes": "5473",
+      "sha256": "f3107fda7495af0011feb8dcc703b380b89b20114fe745921cf92e672de4179d"
+    },
+    {
+      "ruta": "docs/entorno_f2.md",
+      "rol": "Documentación, inventario o trazabilidad",
+      "bytes": "1192",
+      "sha256": "a5a7355b7ccb7b343849277afbed47035793e51bf8cd7fd2d08649a528432b45"
+    },
+    {
+      "ruta": "docs/entradas_reproduccion.csv",
+      "rol": "Documentación, inventario o trazabilidad",
+      "bytes": "20045",
+      "sha256": "a7c2b60cc66ae2119ba2ae6f63e5c6568b1eb690125d246cb64d7d7a8b9a0dfd"
+    },
+    {
+      "ruta": "docs/estado_f2.csv",
+      "rol": "Documentación, inventario o trazabilidad",
+      "bytes": "627",
+      "sha256": "8558456a9b0c24261ffc4e125c865aae652fa235a32fa389f42f86d8056dee55"
+    },
+    {
+      "ruta": "docs/estado_f3.csv",
+      "rol": "Documentación, inventario o trazabilidad",
+      "bytes": "425",
+      "sha256": "fb66d8c4f0488c3e58d092139f7a07e9cbadb315b730c0f371e580589cabf947"
+    },
+    {
+      "ruta": "docs/evidencias_f4/dependencias_resueltas.json",
+      "rol": "Evidencia final F4",
+      "bytes": "3776",
+      "sha256": "887dee18c4e697d70b5dc769950f5593a79447a0ac025d85b58378133bd64ed7"
+    },
+    {
+      "ruta": "docs/evidencias_f4/escena-1.png",
+      "rol": "Evidencia final F4",
+      "bytes": "75203",
+      "sha256": "3f2c28c79f8eb4ca1e39024db496e0f6db8952bea6430e5a02610d99fbdf67ab"
+    },
+    {
+      "ruta": "docs/evidencias_f4/escena-2.png",
+      "rol": "Evidencia final F4",
+      "bytes": "78394",
+      "sha256": "4ac3caeceaf8d96fa24616f904587b85b58f97002eea41ae99e0d7cc781e16bf"
+    },
+    {
+      "ruta": "docs/evidencias_f4/escena-3.png",
+      "rol": "Evidencia final F4",
+      "bytes": "104803",
+      "sha256": "194d0eb8fd257bfe7a7e28aa949a087929ef53bdbd1e851e2eee03302c10f0b6"
+    },
+    {
+      "ruta": "docs/evidencias_f4/estado_git.json",
+      "rol": "Evidencia final F4",
+      "bytes": "1571",
+      "sha256": "a05c97f236edb82d2e97e5cce7a40810905346501454be55ca9d8aecf8bf89c5"
+    },
+    {
+      "ruta": "docs/evidencias_f4/licencia_conagua.json",
+      "rol": "Evidencia final F4",
+      "bytes": "997",
+      "sha256": "1f980cc1079de4bded50127a75fa138930d390a916fbdd505270754de1c0a3d1"
+    },
+    {
+      "ruta": "docs/evidencias_f4/navegador_aislado.json",
+      "rol": "Evidencia final F4",
+      "bytes": "945",
+      "sha256": "568fd15aae012fa93654dc598f2f62783572aa6ba199566a0ec47f94d36a2993"
+    },
+    {
+      "ruta": "docs/evidencias_f4/pruebas_completas.txt",
+      "rol": "Evidencia final F4",
+      "bytes": "2538",
+      "sha256": "2db682b3e3531c15e2990cf04b20318ba51c597bd2de94b3e90156f275031543"
+    },
+    {
+      "ruta": "docs/evidencias_f4/pruebas_sin_laboratorio.txt",
+      "rol": "Evidencia final F4",
+      "bytes": "1050",
+      "sha256": "a13bcffb18ffc144efc1d462db12925103cb4738f1633f730f091549c8adb290"
+    },
+    {
+      "ruta": "docs/evidencias_f4/reproduccion_desde_originales.json",
+      "rol": "Evidencia final F4",
+      "bytes": "1388",
+      "sha256": "dc4137e9417a81dc91a4c478d9a971e908a8583dbbb0a75833da2857af7dcda9"
+    },
+    {
+      "ruta": "docs/evidencias_f4/visor-lidar.png",
+      "rol": "Evidencia final F4",
+      "bytes": "353042",
+      "sha256": "67b14955b35ceef5a79cbb9b4f83f4f66348a7559fc09ae892bfe64b188886ef"
+    },
+    {
+      "ruta": "docs/fuente_categorias.csv",
+      "rol": "Documentación, inventario o trazabilidad",
+      "bytes": "3426",
+      "sha256": "58b7ef665ff8e955589b2911bbb400b37f5222693543f595119aa5046b02ad1d"
+    },
+    {
+      "ruta": "docs/informe_f2.md",
+      "rol": "Documentación, inventario o trazabilidad",
+      "bytes": "4267",
+      "sha256": "87ea7653cffc809f1867a57a02ebd5f323cee9629c07c24d4ad7b9195868c0dc"
+    },
+    {
+      "ruta": "docs/informe_f3.md",
+      "rol": "Documentación, inventario o trazabilidad",
+      "bytes": "5436",
+      "sha256": "a02388cad6d0c4fc3282f34c1387cb8960073e9e5bafdb841406def464b8e1da"
+    },
+    {
+      "ruta": "docs/licencias_publicacion.md",
+      "rol": "Documentación, inventario o trazabilidad",
+      "bytes": "3653",
+      "sha256": "2ee01226f35dd62fe28e7f2a9b2ca2d458a7a434fd303ccc1cd5ab3d6d698574"
+    },
+    {
+      "ruta": "docs/linaje_datos.csv",
+      "rol": "Documentación, inventario o trazabilidad",
+      "bytes": "162366",
+      "sha256": "568fc750b6bdf63732742bb5ddd29adaca2f9b75cc0a6d160d129e8fe36e3ad9"
+    },
+    {
+      "ruta": "docs/manifest_entrega_f3.csv",
+      "rol": "Documentación, inventario o trazabilidad",
+      "bytes": "2710",
+      "sha256": "12cf4bc796b1a282813116fb0eb7850801014606446f9f408af561ca54186653"
+    },
+    {
+      "ruta": "docs/matriz_cobertura_fuentes.csv",
+      "rol": "Documentación, inventario o trazabilidad",
+      "bytes": "2424",
+      "sha256": "b8c23c673e1c70b73be40a61972b1a303c2005cf4b74acb83d461f23c742499e"
+    },
+    {
+      "ruta": "docs/productos_f2.csv",
+      "rol": "Documentación, inventario o trazabilidad",
+      "bytes": "604",
+      "sha256": "2b74d40ceefede01959d582d9516b8ca4341fbe36259af0f7186d7dfb7dc2b60"
+    },
+    {
+      "ruta": "docs/propuesta_f2.md",
+      "rol": "Documentación, inventario o trazabilidad",
+      "bytes": "4476",
+      "sha256": "35def68405839bc0e99af11642636be07962fefff3949de42497d8641940f99a"
+    },
+    {
+      "ruta": "docs/publicacion_git.md",
+      "rol": "Documentación, inventario o trazabilidad",
+      "bytes": "3498",
+      "sha256": "0fb331b26e9c7f2b4e13ee61173604f1042ec697efaa9b4dd09e4cf1f50bc338"
+    },
+    {
+      "ruta": "docs/reproduccion.md",
+      "rol": "Documentación, inventario o trazabilidad",
+      "bytes": "5748",
+      "sha256": "e7f99b000c8f5515c17afaf820f8c9dcc4ebac88f7f4a45df582be38d6342467"
+    },
+    {
+      "ruta": "scripts/auditar_archivos_f1.py",
+      "rol": "Herramienta histórica F1 o dependencias",
+      "bytes": "12195",
+      "sha256": "becdaedcf2da95f076802f05bd635038624fe67933c038c9c0559db4bc425a87"
+    },
+    {
+      "ruta": "scripts/diagnostico_red_f1.py",
+      "rol": "Herramienta histórica F1 o dependencias",
+      "bytes": "1257",
+      "sha256": "58e51910eb3dfbc729fd250c7cf32d89f259d186b89c1a1ebd1b6aa460b10689"
+    },
+    {
+      "ruta": "scripts/generar_catalogos_f1.py",
+      "rol": "Herramienta histórica F1 o dependencias",
+      "bytes": "22305",
+      "sha256": "ee5ecd5e073718cb94353f5dd3ae5356af7ad999b58f308c47d6b1866ce6e73f"
+    },
+    {
+      "ruta": "scripts/recuperar_f1.py",
+      "rol": "Herramienta histórica F1 o dependencias",
+      "bytes": "4671",
+      "sha256": "af80cd898b8b9b69fc33a001633606b0fee92a592fac9e3839c2f65f2d8f5341"
+    },
+    {
+      "ruta": "scripts/recuperar_metadatos_f1.py",
+      "rol": "Herramienta histórica F1 o dependencias",
+      "bytes": "1384",
+      "sha256": "8dbe931523a3e9547fba7f77caeb8f277a2181ab4f5979983b64c7b773a7f315"
+    },
+    {
+      "ruta": "scripts/requirements-f1.txt",
+      "rol": "Herramienta histórica F1 o dependencias",
+      "bytes": "193",
+      "sha256": "a46ad839dd58986b736fc5641ada0bac1a528bb271fabbc7e9eed633851b0669"
+    },
+    {
+      "ruta": "scripts/verificar_f1.py",
+      "rol": "Herramienta histórica F1 o dependencias",
+      "bytes": "4346",
+      "sha256": "b7f2943ea62751add9320aa56a9b52b0441c64936a6833c274f1b1d2bda7b051"
+    },
+    {
+      "ruta": "src/acuifero.py",
+      "rol": "Código ETL, validación o dependencias",
+      "bytes": "5052",
+      "sha256": "9a5a8be7f9e65cb970981fcd7cb61005704f370d2de7916f6371b7fa83de284f"
+    },
+    {
+      "ruta": "src/auditoria_f4.py",
+      "rol": "Código ETL, validación o dependencias",
+      "bytes": "4818",
+      "sha256": "629e891069fa1b3a67e652d63e63007fa50c03e206f87f8b4eb3ebb48d4682a9"
+    },
+    {
+      "ruta": "src/cerrar_auditoria_f4.py",
+      "rol": "Código ETL, validación o dependencias",
+      "bytes": "14524",
+      "sha256": "5f1adc6f20e0680cac82c436ef4930bb77b091f8f1f3756d47938a7387fa72e2"
+    },
+    {
+      "ruta": "src/cerrar_f3.py",
+      "rol": "Código ETL, validación o dependencias",
+      "bytes": "20227",
+      "sha256": "d016c46f01ea1c8cba94a7637eca897e32952dc93f9a8f3d125e863cf40f4b6e"
+    },
+    {
+      "ruta": "src/comun.py",
+      "rol": "Código ETL, validación o dependencias",
+      "bytes": "3346",
+      "sha256": "93d5949e63a3b176abd63cafaee19ba11b6164fb28e1f6cb2f93c0eff272b684"
+    },
+    {
+      "ruta": "src/documentar_f2.py",
+      "rol": "Código ETL, validación o dependencias",
+      "bytes": "16936",
+      "sha256": "52ae32ca24e8b88cd3bc61b539ee682862a261b62b8f1698e955142c84088a71"
+    },
+    {
+      "ruta": "src/drenaje.py",
+      "rol": "Código ETL, validación o dependencias",
+      "bytes": "1813",
+      "sha256": "e136aa51c494c329c9cf40ce8528358004147af9cfc4c26ebb4607091e109d7c"
+    },
+    {
+      "ruta": "src/ejecutar_f2.py",
+      "rol": "Código ETL, validación o dependencias",
+      "bytes": "2029",
+      "sha256": "7b2da499084ccd1082a299fdec5d1bac98555fa3a7b41b8fca860392367d6406"
+    },
+    {
+      "ruta": "src/lidar.py",
+      "rol": "Código ETL, validación o dependencias",
+      "bytes": "3080",
+      "sha256": "80e9e6a1100f8e8b1e0af57ca47c1f2f737266b7633732c3cf21d95607a992fc"
+    },
+    {
+      "ruta": "src/preparar_f3.py",
+      "rol": "Código ETL, validación o dependencias",
+      "bytes": "11862",
+      "sha256": "8587132b4886a775ff1b5f8937aa1531fe5ed4ea5f829bbc0d7929f5818d1101"
+    },
+    {
+      "ruta": "src/probar_paquete_f4.py",
+      "rol": "Código ETL, validación o dependencias",
+      "bytes": "6414",
+      "sha256": "478787ec6a88bd290b1c15f4ede6bac3d11c75822132a8ed9b417e9e91d5b5a8"
+    },
+    {
+      "ruta": "src/probar_visor.py",
+      "rol": "Código ETL, validación o dependencias",
+      "bytes": "3490",
+      "sha256": "210b73035c7058d310391f6ca2583e426ea441595bfa0d76fef688f538576552"
+    },
+    {
+      "ruta": "src/reproducir_en_copia_f4.py",
+      "rol": "Código ETL, validación o dependencias",
+      "bytes": "3050",
+      "sha256": "802e03031ef46707899e9f914ee7995cf5038fc23a32bac4448e607193f5340a"
+    },
+    {
+      "ruta": "src/requirements-f2.txt",
+      "rol": "Código ETL, validación o dependencias",
+      "bytes": "257",
+      "sha256": "3415d6d90831f7f4216d597001271e9c8012397ff34f0954db07e09709708385"
+    },
+    {
+      "ruta": "src/urbano.py",
+      "rol": "Código ETL, validación o dependencias",
+      "bytes": "6344",
+      "sha256": "4583a4374a75292f9cf54a334db95d1aedf41d63217c8cefa48d990fd2b831ce"
+    },
+    {
+      "ruta": "src/validar_booklet_f3.py",
+      "rol": "Código ETL, validación o dependencias",
+      "bytes": "9698",
+      "sha256": "9375e88e1a9b25fdd9c57c4188ba3273971ab7bcfd87c5ccbe7e22d0a08f57be"
+    },
+    {
+      "ruta": "src/verificar_paquete_f3.py",
+      "rol": "Código ETL, validación o dependencias",
+      "bytes": "2096",
+      "sha256": "c84778839a11aa465eebee82edd6e71f5e64fa92c5f40c493b2e9e127eb87d79"
+    },
+    {
+      "ruta": "tests/test_f2.py",
+      "rol": "Prueba automática",
+      "bytes": "8682",
+      "sha256": "148ba3585243aa8062bc6dc0e7ef73601d8dd96efc4adfc44313bcefaa8857a4"
+    },
+    {
+      "ruta": "tests/test_f3.py",
+      "rol": "Prueba automática",
+      "bytes": "4538",
+      "sha256": "cd781db5e836fea2eb44680be7467dacdb1723a20c4fd33847e552881e35eca3"
+    },
+    {
+      "ruta": "tests/test_publicacion_f4.py",
+      "rol": "Prueba automática",
+      "bytes": "5462",
+      "sha256": "fcb6853e3e8fc03bad3a733d37481ee6eb6d2d71481ff86bdd83523a2695a74f"
+    },
+    {
+      "ruta": "visor_lidar/README.md",
+      "rol": "Visor y recurso LiDAR real adaptado",
+      "bytes": "2636",
+      "sha256": "b2c20ab7c93fbf56c94660ff62059e56760493fa417ad657ab2b80d8c647fd66"
+    },
+    {
+      "ruta": "visor_lidar/index.html",
+      "rol": "Visor y recurso LiDAR real adaptado",
+      "bytes": "2316",
+      "sha256": "fe991fd1842c556160c9dc58ad3e96f1cdfc3c7a6d3b155a7d6f34e39093dcd7"
+    },
+    {
+      "ruta": "visor_lidar/metadatos.json",
+      "rol": "Visor y recurso LiDAR real adaptado",
+      "bytes": "1136",
+      "sha256": "5a137e9c5b688a87a9a246f5807c361994b3993e34a1bae6e74aefc34df1d18b"
+    },
+    {
+      "ruta": "visor_lidar/puntos.bin",
+      "rol": "Visor y recurso LiDAR real adaptado",
+      "bytes": "638752",
+      "sha256": "cbb522debb1bcefb87dffd514fd337300bedd06adab817146f5dfbd519c0576b"
+    },
+    {
+      "ruta": "visor_lidar/visor.css",
+      "rol": "Visor y recurso LiDAR real adaptado",
+      "bytes": "1629",
+      "sha256": "7fe803fbe401e4ae0de14a388c2a1c6b200d77d6dbba4bced471d0da45bf565e"
+    },
+    {
+      "ruta": "visor_lidar/visor.js",
+      "rol": "Visor y recurso LiDAR real adaptado",
+      "bytes": "5352",
+      "sha256": "4945b9c1d017c41bdf0696f8f244cfc8d889bc45781841732d1afbda23562f43"
+    }
+  ]
+}

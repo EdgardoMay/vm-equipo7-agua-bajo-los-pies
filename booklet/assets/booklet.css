@@ -1,0 +1,49 @@
+@font-face{font-family:Outfit;src:url('./outfit.ttf') format('truetype');font-style:normal;font-weight:100 900;font-display:swap}
+:root{font-family:Outfit,Arial,sans-serif;color:#17121d;background:#f5f3f7;font-size:16px}
+*{box-sizing:border-box}body{margin:0}a{color:#600d8b}main{max-width:1120px;margin:2rem auto;padding:0 1.1rem}
+.pagina{background:white;padding:2.4rem;border-top:5px solid #600d8b;margin:0 0 2rem;box-shadow:0 5px 22px #2616320b}
+.rotulo,.ceja{font-size:.85rem;letter-spacing:.09em;text-transform:uppercase;color:#600d8b;font-weight:600}
+h1{font-size:clamp(2.5rem,6vw,4.2rem);line-height:1.02;margin:1rem 0}h2{font-size:clamp(1.65rem,3vw,2.35rem);line-height:1.12;margin:.75rem 0}
+h3{font-size:1.15rem}.subtitulo{font-size:1rem;line-height:1.45;color:#4b4350;margin:.8rem 0 1.4rem}
+p{line-height:1.5}.entrada{max-width:52rem;font-size:1.2rem}.navegacion{display:flex;gap:1rem;flex-wrap:wrap;font-size:.9rem;margin-top:1.4rem}
+.cifras{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin:2rem 0}
+.cifra{border-top:2px solid #ed9f22;padding-top:.9rem}.cifra strong{display:block;font-size:2.7rem;color:#600d8b;font-weight:650}.cifra small{display:block;line-height:1.5;color:#5c5263;font-size:.85rem}
+.lectura{border-left:4px solid #ed9f22;padding-left:1rem;font-size:1.05rem;margin:1.4rem 0}
+svg{width:100%;height:auto;display:block;overflow:visible;font-family:Outfit,Arial,sans-serif}
+svg .nombre{font-size:20px;font-weight:550;fill:#17121d}svg .etiqueta{font-size:18px;fill:#514658}
+svg .numero{font-size:20px;font-weight:600;fill:#17121d;font-variant-numeric:tabular-nums}
+svg .numero.pequeno{font-size:18px}.eje text{font-family:Outfit,sans-serif;font-size:17px;fill:#514658}
+.leyenda{font-size:20px;font-weight:600}.foco{fill:#600d8b;color:#600d8b}.comparacion{fill:#a36b0a;color:#a36b0a}
+.fuente,.limite,.contexto{font-size:.875rem;line-height:1.5}.fuente{padding-top:.9rem;border-top:1px solid #e5e7eb;color:#514658}
+.limite{color:#514658}.contexto{background:#f3f0f6;padding:.7rem 1rem}.contexto:empty{display:none}
+.anexo{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;align-items:center;border-top:1px solid #e5e7eb;padding-top:1rem}
+.anexo img{display:block;width:100%;height:auto;border:1px solid #e5e7eb}.nota-editorial{font-size:.875rem;color:#514658}
+.pie{font-size:.875rem;color:#514658}.solo-pantalla{margin:1rem 0}
+@media(max-width:650px){main{padding:0 .6rem;margin:.6rem auto}.pagina{padding:1.2rem}.cifras{grid-template-columns:1fr}.cifra strong{font-size:2.2rem}.anexo{grid-template-columns:1fr}svg{min-width:620px}.grafica-scroll{overflow-x:auto;padding-bottom:.3rem}}
+@page{size:letter portrait;margin:12mm}
+@media print{
+ :root{background:white;font-size:10pt}body,main{margin:0;padding:0;max-width:none}
+ .pagina{padding:4mm 0 0;margin:0;box-shadow:none;border-top:1.3mm solid #600d8b;break-after:page;page-break-after:always;break-inside:avoid}
+ .pagina:last-child{break-after:auto;page-break-after:auto}.rotulo,.ceja{font-size:8.5pt}
+ h1{font-size:34pt;margin:5mm 0}h2{font-size:21pt;margin:4mm 0}h3{font-size:12pt}
+ .subtitulo{font-size:10pt;margin:3mm 0 4mm}.lectura{font-size:10.5pt;margin:4mm 0}
+ .fuente,.limite,.contexto,.nota-editorial,.pie{font-size:9pt;line-height:1.4}
+ .cifras{gap:4mm;margin:5mm 0}.cifra strong{font-size:27pt}.cifra small{font-size:9pt}
+ .entrada{font-size:11pt}.solo-pantalla,.navegacion{display:none}.grafica-scroll{overflow:visible}
+ svg{width:100%;min-width:0;height:auto}.anexo{grid-template-columns:38% 1fr;gap:5mm;margin-top:4mm}
+ a{color:inherit;text-decoration:none}p{orphans:3;widows:3}.contexto{print-color-adjust:exact}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+.etiqueta-final{paint-order:stroke;stroke:white;stroke-width:6px;stroke-linejoin:round}
+.puente{font-size:.9rem;line-height:1.45;border-top:2px solid #ed9f22;padding-top:.7rem}
+.qr-lidar[hidden]{display:none}.qr-lidar figure{margin:1rem 0;break-inside:avoid}
+.qr-lidar-imagen{display:block;width:28mm;height:28mm;min-width:28mm;max-width:28mm;background:white}
+.qr-lidar figcaption{font-size:9pt;overflow-wrap:anywhere;line-height:1.4;margin-top:2mm}
+@media print{
+ /* Saltos entre páginas de contenido, sin forzar uno después de la última escena. */
+ .pagina{break-after:auto;page-break-after:auto}
+ .pagina+.pagina{break-before:page;page-break-before:always}
+ .portada h1{font-size:27pt;line-height:1.08}
+ .anexo img{max-height:40mm;object-fit:contain}
+ .puente{font-size:9pt;margin-top:3mm}
+}

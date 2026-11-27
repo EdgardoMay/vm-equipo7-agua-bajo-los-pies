@@ -1,0 +1,142 @@
+[
+  {
+    "archivo": "booklet/assets/booklet.css",
+    "recurso": "./outfit.ttf",
+    "resuelto": "booklet/assets/outfit.ttf"
+  },
+  {
+    "archivo": "booklet/assets/capitulo.js",
+    "recurso": "../graficas/escenas.js",
+    "resuelto": "booklet/graficas/escenas.js"
+  },
+  {
+    "archivo": "booklet/graficas/escena-1.html",
+    "recurso": "../assets/booklet.css",
+    "resuelto": "booklet/assets/booklet.css"
+  },
+  {
+    "archivo": "booklet/graficas/escena-1.html",
+    "recurso": "../datos/escena-1.csv",
+    "resuelto": "booklet/datos/escena-1.csv"
+  },
+  {
+    "archivo": "booklet/graficas/escena-1.html",
+    "recurso": "../assets/d3-7.9.0.min.js",
+    "resuelto": "booklet/assets/d3-7.9.0.min.js"
+  },
+  {
+    "archivo": "booklet/graficas/escena-1.html",
+    "recurso": "escena-1.js",
+    "resuelto": "booklet/graficas/escena-1.js"
+  },
+  {
+    "archivo": "booklet/graficas/escena-1.js",
+    "recurso": "./escenas.js",
+    "resuelto": "booklet/graficas/escenas.js"
+  },
+  {
+    "archivo": "booklet/graficas/escena-2.html",
+    "recurso": "../assets/booklet.css",
+    "resuelto": "booklet/assets/booklet.css"
+  },
+  {
+    "archivo": "booklet/graficas/escena-2.html",
+    "recurso": "../datos/escena-2.csv",
+    "resuelto": "booklet/datos/escena-2.csv"
+  },
+  {
+    "archivo": "booklet/graficas/escena-2.html",
+    "recurso": "../assets/d3-7.9.0.min.js",
+    "resuelto": "booklet/assets/d3-7.9.0.min.js"
+  },
+  {
+    "archivo": "booklet/graficas/escena-2.html",
+    "recurso": "escena-2.js",
+    "resuelto": "booklet/graficas/escena-2.js"
+  },
+  {
+    "archivo": "booklet/graficas/escena-2.js",
+    "recurso": "./escenas.js",
+    "resuelto": "booklet/graficas/escenas.js"
+  },
+  {
+    "archivo": "booklet/graficas/escena-3.html",
+    "recurso": "../assets/booklet.css",
+    "resuelto": "booklet/assets/booklet.css"
+  },
+  {
+    "archivo": "booklet/graficas/escena-3.html",
+    "recurso": "../datos/escena-3.csv",
+    "resuelto": "booklet/datos/escena-3.csv"
+  },
+  {
+    "archivo": "booklet/graficas/escena-3.html",
+    "recurso": "../assets/d3-7.9.0.min.js",
+    "resuelto": "booklet/assets/d3-7.9.0.min.js"
+  },
+  {
+    "archivo": "booklet/graficas/escena-3.html",
+    "recurso": "escena-3.js",
+    "resuelto": "booklet/graficas/escena-3.js"
+  },
+  {
+    "archivo": "booklet/graficas/escena-3.js",
+    "recurso": "./escenas.js",
+    "resuelto": "booklet/graficas/escenas.js"
+  },
+  {
+    "archivo": "booklet/index.html",
+    "recurso": "assets/booklet.css",
+    "resuelto": "booklet/assets/booklet.css"
+  },
+  {
+    "archivo": "booklet/index.html",
+    "recurso": "img/relieve-lidar.png",
+    "resuelto": "booklet/img/relieve-lidar.png"
+  },
+  {
+    "archivo": "booklet/index.html",
+    "recurso": "datos/escena-1.csv",
+    "resuelto": "booklet/datos/escena-1.csv"
+  },
+  {
+    "archivo": "booklet/index.html",
+    "recurso": "datos/escena-2.csv",
+    "resuelto": "booklet/datos/escena-2.csv"
+  },
+  {
+    "archivo": "booklet/index.html",
+    "recurso": "datos/escena-3.csv",
+    "resuelto": "booklet/datos/escena-3.csv"
+  },
+  {
+    "archivo": "booklet/index.html",
+    "recurso": "assets/d3-7.9.0.min.js",
+    "resuelto": "booklet/assets/d3-7.9.0.min.js"
+  },
+  {
+    "archivo": "booklet/index.html",
+    "recurso": "assets/capitulo.js",
+    "resuelto": "booklet/assets/capitulo.js"
+  },
+  {
+    "archivo": "visor_lidar/index.html",
+    "recurso": "visor.css",
+    "resuelto": "visor_lidar/visor.css"
+  },
+  {
+    "archivo": "visor_lidar/index.html",
+    "recurso": "visor.js",
+    "resuelto": "visor_lidar/visor.js"
+  },
+  {
+    "archivo": "visor_lidar/visor.js",
+    "recurso": "metadatos.json",
+    "resuelto": "visor_lidar/metadatos.json"
+  },
+  {
+    "archivo": "visor_lidar/visor.js",
+    "recurso": "puntos.bin",
+    "resuelto": "visor_lidar/puntos.bin"
+  }
+]

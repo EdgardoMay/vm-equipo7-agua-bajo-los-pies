@@ -1,0 +1,13 @@
+test_congelacion_integra_f3 (test_publicacion_f4.PublicacionF4.test_congelacion_integra_f3) ... ok
+test_dependencias_solo_paquete (test_publicacion_f4.PublicacionF4.test_dependencias_solo_paquete) ... ok
+test_escena_dos_no_crecimiento_aceptacion_pendiente (test_publicacion_f4.PublicacionF4.test_escena_dos_no_crecimiento_aceptacion_pendiente) ... ok
+test_fuentes_y_linaje_resuelven (test_publicacion_f4.PublicacionF4.test_fuentes_y_linaje_resuelven) ... ok
+test_gitignore_excluye_laboratorio_y_permite_entrega (test_publicacion_f4.PublicacionF4.test_gitignore_excluye_laboratorio_y_permite_entrega) ... ok
+test_lidar_binario_licencia_y_limites (test_publicacion_f4.PublicacionF4.test_lidar_binario_licencia_y_limites) ... ok
+test_privacidad_credenciales_y_peso (test_publicacion_f4.PublicacionF4.test_privacidad_credenciales_y_peso) ... ok
+test_tres_cifras_y_categorias_csv (test_publicacion_f4.PublicacionF4.test_tres_cifras_y_categorias_csv) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.087s
+
+OK

@@ -1,0 +1,30 @@
+{
+  "fuente_id": "LIDAR_OT_L1S446",
+  "titulo": "Relieve observado en Yucatán",
+  "origen": "NASA G-LiHT AMIGA-Carb 2013; reprocesamiento Britton 2026",
+  "doi": "https://doi.org/10.5069/G9TH8JX9",
+  "licencia": "CC BY 4.0",
+  "credito": "Britton (2026), NASA Goddard G-LiHT, OpenTopography; apoyo UC_BearcatAI_2025",
+  "captura": "abril–mayo 2013",
+  "publicacion": "2026-11-04",
+  "crs": "EPSG:32616 + EPSG:5773",
+  "unidades": "metros",
+  "puntos_originales": 399212,
+  "puntos_publicables": 39922,
+  "seleccion": "índices 0, paso, 2×paso… del orden original; sin aleatoriedad ni interpolación",
+  "paso": 10,
+  "clases": {
+    "8": 13695,
+    "2": 26227
+  },
+  "formato": "4 float32 little-endian por punto: este_relativo, norte_relativo, altura_relativa, clase",
+  "bytes": 638752,
+  "sha256": "cbb522debb1bcefb87dffd514fd337300bedd06adab817146f5dfbd519c0576b",
+  "extension_metros": [
+    412.8500000000058,
+    401.0600000000559,
+    6.350000000000001
+  ],
+  "error_maximo_conversion_m": 1.464842353016138e-05,
+  "advertencia": "Superficie parcial al sur de Mérida; no representa cuevas ni profundidad del acuífero."
+}

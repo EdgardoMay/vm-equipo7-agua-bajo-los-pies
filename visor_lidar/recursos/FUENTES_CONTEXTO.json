@@ -1,0 +1,47 @@
+{
+  "contorno": {
+    "fuente_id": "CTX_GB_MEX_ADM1_2020",
+    "productor": "INEGI; distribución HDX/geoBoundaries",
+    "boundaryID": "MEX-ADM1-31927357",
+    "ano_representado": 2020,
+    "licencia": "CC BY 3.0 IGO",
+    "metadata_url": "https://www.geoboundaries.org/api/current/gbOpen/MEX/ADM1/",
+    "metadata_metodo": "Campos consultados vía herramienta web; API por terminal devolvió 403",
+    "archivo_original": {
+      "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/MEX/ADM1/geoBoundaries-MEX-ADM1_simplified.geojson",
+      "bytes": 4002824,
+      "sha256": "b423203a468351f334077096fc28a2e3cc6851c68d7a0710e341e780955b8425",
+      "features": 32
+    },
+    "transformacion": "Selección shapeISO=MX-YUC de geometría ya generalizada; SVG equirectangular para localización, sin uso analítico"
+  },
+  "lidar": {
+    "fuente_id": "LIDAR_OT_L1S446",
+    "sha256": "38bd4866c2544dfe483c0c18951004bc7037c10a8924a86a20d3363b1cbb4f01",
+    "metodo": "Extremos de cabecera LAZ; cuatro vértices UTM transformados con pyproj 32616→4326, sin inventar coordenadas",
+    "advertencia": "Envolvente rectangular, no huella exacta de puntos, no parcela ni cueva; se publica solo localización de tesela pública"
+  },
+  "cenote": {
+    "fuente_id": "HELLS_BELLS_HEIDELBERG",
+    "doi": "https://doi.org/10.11588/heidicon/1264341",
+    "institucion": "Universidad de Heidelberg",
+    "lugar": "El Zapote, Quintana Roo",
+    "licencia": "CC BY-SA 4.0",
+    "estado": "Captura auténtica del modelo; NO malla interactiva",
+    "autores": [
+      "Simon Michael Ritter",
+      "Christian Seitz",
+      "Winniwarter Lukas (grafía del registro)",
+      "Bernhard Höfle",
+      "Jerónimo Avilés Olguín",
+      "Wolfgang Stinnesbeck"
+    ],
+    "sha256_preview": "94c44725004aa2a25aad28390c46a718bf318ff0bfc5bf7425b8bdcbf21ac8cc",
+    "registro_sha256": "a7442d20f01314cd1d503e26bfcfecccc1828b93de059efbeef8bfcb9697523f",
+    "transformacion": "PNG copiado sin cambios; sin reconstrucción o invento de geometría"
+  },
+  "concepto": {
+    "referencia": "https://sidof.segob.gob.mx/notas/docFuente/5312870",
+    "alcance": "Explicación regional de vulnerabilidad; no medición en El Zapote ni vínculo probado con una fosa particular"
+  }
+}
