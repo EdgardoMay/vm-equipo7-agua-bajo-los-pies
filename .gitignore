@@ -67,3 +67,7 @@ Thumbs.db
 
 # Excepción revisada: puntos reales reducidos, CC BY 4.0, 638752 bytes
 !visor_lidar/puntos.bin
+
+# F5-B: pruebas visuales históricas se conservan localmente, no en la rama publicada.
+/docs/evidencias_*/*.png
+/docs/evidencias_*/*.pdf
